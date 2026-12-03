@@ -1,8 +1,7 @@
 import type { Uri } from 'vscode'
-import type { DraculaPalettes } from '~/enums/draculaPalettes'
 
 /**
- * Config interacting with `<flavor>/theme.json` files.
+ * Config interacting with `dist/theme.json` files.
  */
 export interface ThemeConfig {
   hidesExplorerArrows: boolean
@@ -16,7 +15,7 @@ export interface ThemeConfig {
 }
 
 /**
- * Config interacting with `<flavor>/icons/*.svg` files.
+ * Config interacting with `dist/icons/*.svg` files.
  */
 export interface IconsConfig {
   monochrome: boolean
@@ -30,10 +29,10 @@ export type Config = ThemeConfig & IconsConfig
 /**
  * Runtime theme paths
  */
-export type ThemePaths = Record<DraculaPalettes, {
+export interface ThemePaths {
   icons: Uri
   theme: Uri
-}>
+}
 /**
  * Icon name/path mapping.
  * @see https://code.visualstudio.com/api/extension-guides/file-icon-theme#icon-definitions
@@ -41,11 +40,10 @@ export type ThemePaths = Record<DraculaPalettes, {
 export type IconDefinitions = Record<string, { iconPath: string }>
 
 /**
- * Icon theme respecting VSC schema.
+ * File/folder icon associations.
  * @see https://code.visualstudio.com/api/extension-guides/file-icon-theme#file-association
  */
-export interface VscTheme {
-  hidesExplorerArrows: boolean
+export interface FileAssociations {
   file: string
   folder: string
   folderExpanded: string
@@ -56,5 +54,14 @@ export interface VscTheme {
   fileNames: Record<string, string>
   folderNames: Record<string, string>
   folderNamesExpanded: Record<string, string>
+}
+
+/**
+ * Icon theme respecting VSC schema.
+ * @see https://code.visualstudio.com/api/extension-guides/file-icon-theme#file-association
+ */
+export interface VscTheme extends FileAssociations {
+  hidesExplorerArrows: boolean
+  light: FileAssociations
   iconDefinitions: IconDefinitions
 }

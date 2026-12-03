@@ -32,18 +32,14 @@ export function getUnflavoredPath(context: ExtensionContext) {
 }
 
 /**
- * Get flavored folder paths
+ * Get theme paths
  * @param context current extension context
- * @returns flavored icons/theme paths
+ * @returns icons/theme paths
  */
 export function getThemePaths(context: ExtensionContext): ThemePaths {
   const root = getRootPath(context)
-  const flavors = ['dracula', 'draculaPro', 'draculaProAlucard'] as const
-  return Object.fromEntries(flavors.map(flavor => [
-    flavor,
-    {
-      icons: Uri.joinPath(root, flavor, 'icons'),
-      theme: Uri.joinPath(root, flavor, 'theme.json'),
-    },
-  ])) as ThemePaths
+  return {
+    icons: Uri.joinPath(root, 'icons'),
+    theme: Uri.joinPath(root, 'theme.json'),
+  }
 }

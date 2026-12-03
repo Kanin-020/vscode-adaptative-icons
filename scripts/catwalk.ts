@@ -1,42 +1,61 @@
-import type { FlavorName } from '~/utils/palettes'
-import { mkdtemp, readdir, rm, writeFile } from 'node:fs/promises'
+/**
+ * Generates assets/catwalk.webp with diagonal bands, from light to dark.
+ */
+
+import { Buffer } from 'node:buffer'
+import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join, resolve, sep } from 'node:path'
 import { exit } from 'node:process'
 import { consola } from 'consola'
 import { launch } from 'puppeteer'
 import sharp from 'sharp'
-import { folders, palettes } from '~/utils/palettes'
+import { compileIcon } from '~/utils/icons'
+import { getDefaultTheme } from './defaultThemes'
 
 const OUT = 'assets/catwalk.webp'
 const HEIGHT = 1200
 const WIDTH = 2100
+const SOURCE = resolve('icons', 'css-variables')
 
-const flavorEntries = folders
-  .filter(f => f !== 'css-variables')
-  .map(f => [f, Object.fromEntries(palettes[f])] as const)
+const themes = await Promise.all([
+  getDefaultTheme('light-modern'),
+  getDefaultTheme('solarized-light'),
+  getDefaultTheme('monokai'),
+  getDefaultTheme('dark-modern'),
+])
 
-const allIcons = await readdir('icons/dracula')
+const variants = themes.map(theme => ({
+  name: theme.slug,
+  theme,
+  compile: (svg: string) => compileIcon(svg, theme.palette, { monochrome: false }),
+}))
+
+type Variant = (typeof variants)[number]
+
+const allIcons = await readdir(SOURCE)
 const fileIcons = allIcons
   .filter(i => !i.startsWith('folder_') && !i.startsWith('_'))
   .toSorted(() => 0.5 - Math.random())
+const svgs = Object.fromEntries(await Promise.all(
+  allIcons.map(async i => [i, await readFile(join(SOURCE, i), 'utf8')] as const),
+))
 
-function generateIcons(flavor: FlavorName) {
+function generateIcons() {
   return Array.from({ length: 6 })
-    .flatMap(() => fileIcons.map(i => resolve(join('icons', flavor, i))))
+    .flatMap(() => fileIcons)
 }
 
-function generateHtml(flavor: FlavorName) {
-  const flavorColors = Object.fromEntries(palettes[flavor])
-  const icons = generateIcons(flavor)
+function generateHtml(variant: Variant) {
+  const icons = generateIcons()
 
   return `
   <html>
     <head>
       <style>
         body {
-          color: ${flavorColors.text};
-          background-color: ${flavorColors.base};
+          color: ${variant.theme.palette.text};
+          background-color: ${variant.theme.palette.base};
         }
         .icon {
           width: 96px;
@@ -55,7 +74,7 @@ function generateHtml(flavor: FlavorName) {
     </head>
     <body>
       <div class="grid">
-        ${icons.map(i => `<img class="icon" src="${i}">`).join('\n')}
+        ${icons.map(i => `<img class="icon" src="data:image/svg+xml,${encodeURIComponent(variant.compile(svgs[i]))}">`).join('\n')}
       </div>
     </body>
   </html>
@@ -67,11 +86,11 @@ try {
 
   const tmp = await mkdtemp(join(tmpdir(), sep))
 
-  const images = await Promise.all(flavorEntries.map(async ([flavor]) => {
-    const htmlPath = join(tmp, `${flavor}.html`)
-    const screenshotPath = join(tmp, `${flavor}.png`) as `${string}.png`
+  const images = await Promise.all(variants.map(async (variant) => {
+    const htmlPath = join(tmp, `${variant.name}.html`)
+    const screenshotPath = join(tmp, `${variant.name}.png`) as `${string}.png`
 
-    await writeFile(htmlPath, generateHtml(flavor as FlavorName))
+    await writeFile(htmlPath, generateHtml(variant))
 
     const browser = await launch({ args: ['--no-sandbox'] })
     const page = await browser.newPage()
@@ -89,42 +108,61 @@ try {
     return screenshotPath
   }))
 
-  // TODO
-  const SLICE_COUNT = images.length
-  const SLICE_WIDTH = Math.floor(WIDTH / SLICE_COUNT)
+  // Diagonal cuts matching the original artwork: boundaries at 525, 1050 and
+  // 1575 px, shifted +270 px at the top and -270 px at the bottom.
+  const SLANT = 0.45
+  const boundaries = themes.slice(0, -1).map((_, i) => (WIDTH / themes.length) * (i + 1))
 
-  const slices = await Promise.all(
-    images.map((img, i) =>
-      sharp(img)
+  function boundary(index: number, y: number) {
+    return boundaries[index] + SLANT * (HEIGHT / 2 - y)
+  }
+
+  function bandMask(index: number) {
+    const leftTop = index === 0 ? 0 : boundary(index - 1, 0)
+    const rightTop = index === themes.length - 1 ? WIDTH : boundary(index, 0)
+    const rightBottom = index === themes.length - 1 ? WIDTH : boundary(index, HEIGHT)
+    const leftBottom = index === 0 ? 0 : boundary(index - 1, HEIGHT)
+
+    const points = [
+      leftTop,
+      0,
+      rightTop,
+      0,
+      rightBottom,
+      HEIGHT,
+      leftBottom,
+      HEIGHT,
+    ].join(' ')
+
+    return Buffer.from(`
+      <svg width="${WIDTH}" height="${HEIGHT}" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="${points}" fill="#fff" stroke="#fff" stroke-width="2"/>
+      </svg>
+    `)
+  }
+
+  const layers = await Promise.all(
+    images.map(async (img, i) => ({
+      input: await sharp(img)
         .resize(WIDTH, HEIGHT)
-        .extract({
-          left: i * SLICE_WIDTH,
-          top: 0,
-          width: SLICE_WIDTH,
-          height: HEIGHT,
-        })
+        .ensureAlpha()
+        .composite([{ input: bandMask(i), blend: 'dest-in' }])
+        .png()
         .toBuffer(),
-    ),
+      top: 0,
+      left: 0,
+    })),
   )
-
-  const composite = slices.map((input, i) => ({
-    input,
-    top: 0,
-    left: i * SLICE_WIDTH,
-  }))
-
-  const totalWidth = WIDTH
-  const totalHeight = HEIGHT
 
   await sharp({
     create: {
-      width: totalWidth,
-      height: totalHeight,
+      width: WIDTH,
+      height: HEIGHT,
       channels: 4,
-      background: '#282a36',
+      background: themes[themes.length - 1].palette.base,
     },
   })
-    .composite(composite)
+    .composite(layers)
     .webp()
     .toFile(OUT)
 

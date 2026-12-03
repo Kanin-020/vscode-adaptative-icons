@@ -1,5 +1,6 @@
-import type { IconDefinitions, ThemeConfig, VscTheme } from '~/types'
+import type { FileAssociations, IconDefinitions, ThemeConfig, VscTheme } from '~/types'
 import { defu } from 'defu'
+import { LIGHT_SUFFIX } from '~/constants'
 import { defaultConfig } from '~/defaults'
 
 /**
@@ -15,9 +16,9 @@ export function compileTheme(overrides: Partial<ThemeConfig>, iconDefinitions: I
     specificFolders,
   } = defu(overrides, defaultConfig)
 
-  return {
-    hidesExplorerArrows,
+  const folderNames = specificFolders ? associations.folderNames : {}
 
+  const theme: FileAssociations = {
     file: '_file',
     folder: '_folder',
     folderExpanded: '_folder_open',
@@ -28,9 +29,14 @@ export function compileTheme(overrides: Partial<ThemeConfig>, iconDefinitions: I
     fileExtensions: associations.fileExtensions,
     fileNames: associations.fileNames,
 
-    folderNames: specificFolders ? associations.folderNames : {},
-    folderNamesExpanded: specificFolders ? expanded(associations.folderNames) : {},
+    folderNames,
+    folderNamesExpanded: specificFolders ? expanded(folderNames) : {},
+  }
 
+  return {
+    hidesExplorerArrows,
+    ...theme,
+    light: lightVariant(theme),
     iconDefinitions,
   }
 }
@@ -42,4 +48,30 @@ export function compileTheme(overrides: Partial<ThemeConfig>, iconDefinitions: I
  */
 function expanded(obj: Record<string, string>) {
   return Object.entries(obj).reduce((a, [f, i]) => ({ ...a, [f]: `${i}_open` }), {})
+}
+
+/**
+ * Points every association to its light (Alucard) counterpart
+ * @param theme dark associations
+ * @returns associations referencing `<icon>_light` definitions
+ */
+function lightVariant(theme: FileAssociations): FileAssociations {
+  const light = (icon: string) => `${icon}${LIGHT_SUFFIX}`
+  const lightMap = (icons: Record<string, string>) =>
+    Object.fromEntries(Object.entries(icons).map(([key, icon]) => [key, light(icon)]))
+
+  return {
+    file: light(theme.file),
+    folder: light(theme.folder),
+    folderExpanded: light(theme.folderExpanded),
+    rootFolder: light(theme.rootFolder),
+    rootFolderExpanded: light(theme.rootFolderExpanded),
+
+    languageIds: lightMap(theme.languageIds),
+    fileExtensions: lightMap(theme.fileExtensions),
+    fileNames: lightMap(theme.fileNames),
+
+    folderNames: lightMap(theme.folderNames),
+    folderNamesExpanded: lightMap(theme.folderNamesExpanded),
+  }
 }

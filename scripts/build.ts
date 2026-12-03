@@ -7,12 +7,12 @@ import { createVSIX } from '@vscode/vsce'
 import { consola } from 'consola'
 import packageJson from 'package.json' assert { type: 'json' }
 import { build } from 'tsup'
-import { compileIcon } from '~/utils/icons'
-import { folders } from '~/utils/palettes'
+import { compileIcon, lightSvgPath } from '~/utils/icons'
+import { palettes } from '~/utils/palettes'
 import { compileTheme } from '~/utils/themes'
 
 const DIST = 'dist'
-const flavors = folders.filter(f => f !== 'css-variables')
+const SOURCE = join('icons', 'css-variables')
 
 try {
   consola.info('Deleting previous build...')
@@ -29,33 +29,32 @@ catch (error) {
 }
 
 try {
-  consola.info('Generating flavored icon SVGs to dist...')
+  consola.info('Generating icon SVGs to dist...')
 
-  const unflavoredIcons = await readdir(join('icons', 'css-variables'))
+  const unflavoredIcons = await readdir(SOURCE)
   await mkdir(join(DIST, 'unflavored'), { recursive: true })
-  await cp(join('icons', 'css-variables'), join(DIST, 'unflavored'), { recursive: true })
+  await cp(SOURCE, join(DIST, 'unflavored'), { recursive: true })
 
-  await Promise.all(flavors.map(async (f) => {
-    const flavorPath = join(DIST, f, 'icons')
-    await mkdir(flavorPath, { recursive: true })
-    await Promise.all(unflavoredIcons.map(async (i) => {
-      const icon = await readFile(join('icons', 'css-variables', i), 'utf8')
-      await writeFile(join(flavorPath, i), compileIcon(icon, f, { monochrome: false }))
-    }))
+  const iconsPath = join(DIST, 'icons')
+  await mkdir(iconsPath, { recursive: true })
+  await Promise.all(unflavoredIcons.map(async (i) => {
+    const icon = await readFile(join(SOURCE, i), 'utf8')
+    await writeFile(join(iconsPath, i), compileIcon(icon, palettes.dark, { monochrome: false }))
+    await writeFile(join(iconsPath, lightSvgPath(i)), compileIcon(icon, palettes.light, { monochrome: false }))
   }))
 
-  consola.success('Generated flavored icon SVGs to dist.')
+  consola.success('Generated icon SVGs to dist.')
 }
 catch (error) {
-  consola.error('Failed to generate flavored icon SVGs: ', error)
+  consola.error('Failed to generate icon SVGs: ', error)
   exit(1)
 }
 
 try {
-  consola.info('Building themes and icon definitions...')
+  consola.info('Building theme and icon definitions...')
 
   // generate iconDefinitions.json file and save to dist
-  const icons = await readdir(join(DIST, flavors[0], 'icons'))
+  const icons = await readdir(join(DIST, 'icons'))
   const iconDefinitions = icons.reduce((d, i) => ({
     ...d,
     [basename(i, '.svg')]: { iconPath: `./icons/${i}` },
@@ -67,17 +66,15 @@ try {
 
   // compile theme.json and write to dist
   const theme = compileTheme({}, iconDefinitions)
-  await Promise.all(flavors.map(async (f) => {
-    await writeFile(
-      join(DIST, f, 'theme.json'),
-      JSON.stringify(theme, null, 2),
-    )
-  }))
+  await writeFile(
+    join(DIST, 'theme.json'),
+    JSON.stringify(theme, null, 2),
+  )
 
-  consola.success('Built themes and icon definitions.')
+  consola.success('Built theme and icon definitions.')
 }
 catch (error) {
-  consola.error('Failed to build themes or icon definitions: ', error)
+  consola.error('Failed to build theme or icon definitions: ', error)
   exit(1)
 }
 

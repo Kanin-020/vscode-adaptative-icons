@@ -11,32 +11,29 @@ import { folderIcons } from '~/defaults/folderIcons'
 
 let exitCode = 0
 
-const ICONS = 'icons'
-const flavors = await readdir(resolve(ICONS))
+const ICONS = resolve(join('icons', 'css-variables'))
 
 consola.info('Running integrity check...')
 
-await Promise.all(flavors.map(async (f) => {
-  const icons = await readdir(resolve(join(ICONS, f)))
+const icons = await readdir(ICONS)
 
-  Object.keys(fileIcons).forEach((fi) => {
-    if (!icons.some(i => basename(i, '.svg') === fi)) {
-      consola.error(`Missing ${f} icon for ${fi}`)
-      exitCode++
-    }
-  })
+Object.keys(fileIcons).forEach((fi) => {
+  if (!icons.some(i => basename(i, '.svg') === fi)) {
+    consola.error(`Missing icon for ${fi}`)
+    exitCode++
+  }
+})
 
-  Object.keys(folderIcons).forEach((fi) => {
-    if (!icons.some(i => basename(i, '.svg') === `folder_${fi}`)) {
-      consola.error(`Missing ${f} folder icon for ${fi}`)
-      exitCode++
-    }
-    if (!icons.some(i => basename(i, '.svg') === `folder_${fi}_open`)) {
-      consola.error(`Missing ${f} open folder icon for ${fi}`)
-      exitCode++
-    }
-  })
-}))
+Object.keys(folderIcons).forEach((fi) => {
+  if (!icons.some(i => basename(i, '.svg') === `folder_${fi}`)) {
+    consola.error(`Missing folder icon for ${fi}`)
+    exitCode++
+  }
+  if (!icons.some(i => basename(i, '.svg') === `folder_${fi}_open`)) {
+    consola.error(`Missing open folder icon for ${fi}`)
+    exitCode++
+  }
+})
 
 if (exitCode === 0)
   consola.success('Integrity check passed.')

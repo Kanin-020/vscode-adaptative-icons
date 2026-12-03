@@ -1,29 +1,51 @@
 /**
- * Generates previews (.webp) for all flavors.
+ * Generates a preview (.webp) for each VS Code default theme.
  */
 
-import type { FlavorName } from '~/utils/palettes'
-import { mkdtemp, readdir, rm, writeFile } from 'node:fs/promises'
+import type { DefaultTheme } from '../defaultThemes'
+import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join, resolve, sep } from 'node:path'
 import { exit } from 'node:process'
 import { consola } from 'consola'
 import { launch } from 'puppeteer'
-import { folders, palettes } from '~/utils/palettes'
+import { compileIcon } from '~/utils/icons'
+import { getDefaultThemes } from '../defaultThemes'
+
+const SOURCE = resolve('icons', 'css-variables')
+
+interface Variant {
+  theme: DefaultTheme
+  compile: (svg: string) => string
+}
 
 try {
   consola.info('Generating previews...')
 
-  const allIcons = await readdir('icons/dracula')
+  const variants: Variant[] = (await getDefaultThemes()).map(theme => ({
+    theme,
+    compile: (svg: string) => compileIcon(svg, theme.palette, { monochrome: false }),
+  }))
+
+  const allIcons = await readdir(SOURCE)
   const fileIcons = allIcons.filter(i => !i.startsWith('folder_') && !i.startsWith('_'))
   const folderIcons = allIcons.filter(i => i.startsWith('folder_') && !i.endsWith('_open.svg'))
+  const svgs = Object.fromEntries(await Promise.all(
+    allIcons.map(async i => [i, await readFile(join(SOURCE, i), 'utf8')] as const),
+  ))
 
-  function iconPath(icon: string, flavor: FlavorName) {
-    return `${resolve(join('icons', flavor, icon))}`
+  function iconBlock(icon: string, variant: Variant) {
+    const src = `data:image/svg+xml,${encodeURIComponent(variant.compile(svgs[icon]))}`
+
+    return `
+      <div class="icon-block">
+        <img class="icon" src="${src}">
+        ${icon.slice(0, -4)}
+      </div>
+    `
   }
 
-  function generateHtml(flavor: FlavorName) {
-    const flavorColors = Object.fromEntries(palettes[flavor])
+  function generateHtml(variant: Variant) {
     return `
       <html>
         <head>
@@ -35,8 +57,8 @@ try {
               margin: 0;
             }
             .container {
-              color: ${flavorColors.text};
-              background-color: ${flavorColors.base};
+              color: ${variant.theme.palette.text};
+              background-color: ${variant.theme.palette.base};
               width: 1500px;
               display: flex;
               flex-direction: column;
@@ -68,20 +90,10 @@ try {
         <body>
           <div class="container">
             <div class="grid">
-              ${fileIcons.map(i => `
-                <div class="icon-block">
-                  <img class="icon" src="${iconPath(i, flavor)}">
-                  ${i.slice(0, -4)}
-                </div>
-              `).join('\n')}
+              ${fileIcons.map(i => iconBlock(i, variant)).join('\n')}
             </div>
             <div class="folder-grid">
-              ${folderIcons.map(i => `
-                <div class="icon-block">
-                  <img class="icon" src="${iconPath(i, flavor)}">
-                  ${i.slice(0, -4)}
-                </div>
-              `).join('\n')}
+              ${folderIcons.map(i => iconBlock(i, variant)).join('\n')}
             </div>
           </div>
         </body>
@@ -90,12 +102,11 @@ try {
   }
 
   const tmp = await mkdtemp(join(tmpdir(), sep))
-  const flavorList = folders.filter(f => f !== 'css-variables') as FlavorName[]
 
-  await Promise.all(flavorList.map(async (flavor) => {
-    const htmlPath = join(tmp, `${flavor}.html`)
-    const screenshotPath = join('assets', `${flavor}.webp`) as `${string}.webp`
-    await writeFile(htmlPath, generateHtml(flavor))
+  await Promise.all(variants.map(async (variant) => {
+    const htmlPath = join(tmp, `${variant.theme.slug}.html`)
+    const screenshotPath = join('assets', `default-${variant.theme.slug}.webp`) as `${string}.webp`
+    await writeFile(htmlPath, generateHtml(variant))
     const browser = await launch({
       args: ['--no-sandbox'],
     })

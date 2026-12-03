@@ -1,17 +1,17 @@
 {
   "publisher": "kanin-020",
-  "name": "dracula-icons",
-  "displayName": "Dracula Icons",
+  "name": "adaptative-icons",
+  "displayName": "Adaptative Icons",
   "type": "module",
   "version": "1.0.0",
   "private": true,
   "packageManager": "pnpm@10.18.2",
-  "description": "🦇 Dark icon theme for VSCode",
+  "description": "Icon theme that adapts its palette to any VS Code color theme",
   "author": "kanin",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Kanin-020/vscode-dracula-icons"
+    "url": "https://github.com/Kanin-020/vscode-adaptative-icons"
   },
   "keywords": [
     "theme",
@@ -22,9 +22,9 @@
     "pixel perfect",
     "perfect pixel",
     "line icons",
-    "dracula",
-    "dracula theme",
-    "dracula icons",
+    "adaptive",
+    "adaptive colors",
+    "icon-theme",
     "vscode",
     "vscode-theme",
     "vscode-icons",
@@ -49,39 +49,39 @@
   ],
   "contributes": {
     "configuration": {
-      "title": "Dracula Icons",
+      "title": "Adaptative Icons",
       "properties": {
-        "dracula-icons.hidesExplorerArrows": {
+        "adaptative-icons.hidesExplorerArrows": {
           "type": "boolean",
           "default": false,
           "description": "Hides arrows next to folders in the explorer."
         },
-        "dracula-icons.specificFolders": {
+        "adaptative-icons.specificFolders": {
           "type": "boolean",
           "default": true,
           "description": "Display specific folder icons. Disable to only use default folder icon."
         },
-        "dracula-icons.monochrome": {
+        "adaptative-icons.monochrome": {
           "type": "boolean",
           "default": false,
           "description": "Only use Text color for icons."
         },
-        "dracula-icons.associations.languages": {
+        "adaptative-icons.associations.languages": {
           "type": "object",
           "default": {},
           "description": "Custom languageId/icon associations."
         },
-        "dracula-icons.associations.extensions": {
+        "adaptative-icons.associations.extensions": {
           "type": "object",
           "default": {},
           "description": "Custom fileExtension/icon associations."
         },
-        "dracula-icons.associations.files": {
+        "adaptative-icons.associations.files": {
           "type": "object",
           "default": {},
           "description": "Custom fileName/icon associations."
         },
-        "dracula-icons.associations.folders": {
+        "adaptative-icons.associations.folders": {
           "type": "object",
           "default": {},
           "description": "Custom folderName/icon associations."
@@ -90,62 +90,22 @@
     },
     "commands": [
       {
-        "command": "dracula-icons.reset",
-        "title": "Dracula Icons: Factory reset settings"
+        "command": "adaptative-icons.reset",
+        "title": "Adaptative Icons: Factory reset settings"
       }
     ],
     "iconThemes": [
       {
-        "id": "dracula-icons",
-        "label": "Dracula",
-        "path": "./dist/dracula/theme.json"
-      },
-      {
-        "id": "dracula-pro-icons",
-        "label": "Dracula Pro",
-        "path": "./dist/draculaPro/theme.json"
-      },
-      {
-        "id": "dracula-pro-alucard-icons",
-        "label": "Dracula Pro (Alucard)",
-        "path": "./dist/draculaProAlucard/theme.json"
-      },
-      {
-        "id": "dracula-pro-blade-icons",
-        "label": "Dracula Pro (Blade)",
-        "path": "./dist/draculaProBlade/theme.json"
-      },
-      {
-        "id": "dracula-pro-buffy-icons",
-        "label": "Dracula Pro (Buffy)",
-        "path": "./dist/draculaProBuffy/theme.json"
-      },
-      {
-        "id": "dracula-pro-lincoln-icons",
-        "label": "Dracula Pro (Lincoln)",
-        "path": "./dist/draculaProLincoln/theme.json"
-      },
-      {
-        "id": "dracula-pro-morbius-icons",
-        "label": "Dracula Pro (Morbius)",
-        "path": "./dist/draculaProMorbius/theme.json"
-      },
-      {
-        "id": "dracula-pro-morbius-icons",
-        "label": "Dracula Pro (Morbius)",
-        "path": "./dist/draculaProMorbius/theme.json"
-      },
-      {
-        "id": "dracula-pro-van-helsing-icons",
-        "label": "Dracula Pro (Van Helsing)",
-        "path": "./dist/draculaProVanHelsing/theme.json"
+        "id": "adaptative-icons",
+        "label": "Adaptative Icons",
+        "path": "./dist/theme.json",
+        "_watch": true
       }
     ]
   },
   "scripts": {
     "build": "tsx scripts/build.ts",
     "catwalk": "tsx scripts/catwalk.ts",
-    "icons:generate": "tsx scripts/icons/generate.ts",
     "icons:optimize": "tsx scripts/icons/optimize.ts",
     "icons:preview": "tsx scripts/icons/preview.ts",
     "icons": "pnpm run --sequential '/^icons:.*/'",
@@ -155,9 +115,6 @@
     "lint:fix": "eslint . --fix",
     "release": "changelogen --release",
     "typecheck": "tsc"
-  },
-  "dependencies": {
-    "dotenv": "^17.4.1"
   },
   "devDependencies": {
     "@actions/core": "^1.11.1",

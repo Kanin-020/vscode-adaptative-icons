@@ -1,39 +1,20 @@
-import type { DraculaPalettes } from '~/enums/draculaPalettes'
 import type { IconsConfig } from '~/types'
 import type { ColorName } from '~/types/colorName'
 import defu from 'defu'
+import { LIGHT_SUFFIX } from '~/constants'
 import { defaultConfig } from '~/defaults'
-import { palettes } from '~/utils/palettes'
 
 /**
- * Get color map for a flavor
- */
-function getColorMap(flavor: DraculaPalettes): Record<ColorName, string> {
-  return Object.fromEntries(palettes[flavor]) as Record<ColorName, string>
-}
-
-/**
- * Create icon with Text color from `flavor` only
+ * Replace color variables in an unflavored icon with a palette
  * @param svg unflavored (css-variables) icon svg
- * @param flavor flavor to pick Text color from
- * @returns flavored monochrome icon svg
+ * @param colors palette to pick colors from
+ * @param monochrome only use Text color
+ * @returns flavored icon svg
  */
-export function monochromeIcon(svg: string, flavor: DraculaPalettes) {
-  const colors = getColorMap(flavor)
-  return svg.replaceAll(
-    /var\(--vscode-ctp-\w+\)/g,
-    colors.text,
-  )
-}
+function recolor(svg: string, colors: Record<ColorName, string>, monochrome: boolean) {
+  if (monochrome)
+    return svg.replaceAll(/var\(--vscode-ctp-\w+\)/g, colors.text)
 
-/**
- * Create icon with default colors from `flavor`
- * @param svg unflavored (css-variables) icon svg
- * @param flavor flavor to pick palette from
- * @returns flavored default icon svg
- */
-export function defaultIcon(svg: string, flavor: DraculaPalettes) {
-  const colors = getColorMap(flavor)
   return svg.replaceAll(
     /var\(--vscode-ctp-\w+\)/g,
     v => colors[v.slice(17, -1) as ColorName],
@@ -41,30 +22,46 @@ export function defaultIcon(svg: string, flavor: DraculaPalettes) {
 }
 
 /**
- * Create icon given IconsConfig
- * @param svg unflavored (css-variables) icon svg
- * @param flavor flavor to pick palette from
- * @param config config to pick options from
- * @returns flavored default icon svg
+ * Resolve `monochrome` option, falling back to defaults
  */
-export function compileIcon(svg: string, flavor: DraculaPalettes, config: Partial<IconsConfig>) {
-  const { monochrome } = defu(config, {
-    monochrome: defaultConfig.monochrome,
-  })
+function isMonochrome(config: Partial<IconsConfig>) {
+  return defu(config, { monochrome: defaultConfig.monochrome }).monochrome
+}
 
-  return monochrome ? monochromeIcon(svg, flavor) : defaultIcon(svg, flavor)
+/**
+ * Create an icon given a palette
+ * @param svg unflavored (css-variables) icon svg
+ * @param colors palette to color the icon with
+ * @param config config to pick options from
+ * @returns flavored icon svg
+ */
+export function compileIcon(svg: string, colors: Record<ColorName, string>, config: Partial<IconsConfig>) {
+  return recolor(svg, colors, isMonochrome(config))
+}
+
+/**
+ * Generate a stable hash for a palette
+ * @param colors palette to hash
+ * @returns short hash
+ */
+export function paletteHash(colors: Record<ColorName, string>) {
+  const value = Object.values(colors).join('')
+
+  let hash = 5381
+  for (let i = 0; i < value.length; i++)
+    hash = (hash * 33) ^ value.charCodeAt(i)
+
+  return (hash >>> 0).toString(36)
 }
 
 /**
  * Generate hash based on options, used to bust VSC cache
  * @param config config to pick options from
+ * @param colors palette the icons are compiled with
  * @returns hash
  */
-export function iconHash(config: Partial<IconsConfig>) {
-  const hash = []
-  if (config.monochrome)
-    hash.push('m')
-  return hash.join('')
+export function iconHash(config: Partial<IconsConfig>, colors: Record<ColorName, string>) {
+  return `${paletteHash(colors)}${isMonochrome(config) ? 'm' : ''}`
 }
 
 /**
@@ -75,4 +72,13 @@ export function iconHash(config: Partial<IconsConfig>) {
  */
 export function hashedSvgPath(svgPath: string, hash: string) {
   return `${svgPath.slice(0, -4)}${hash}.svg`
+}
+
+/**
+ * Adds light suffix to an SVG path
+ * @param svgPath path string `<basename>.svg`
+ * @returns `<basename>_light.svg`
+ */
+export function lightSvgPath(svgPath: string) {
+  return `${svgPath.slice(0, -4)}${LIGHT_SUFFIX}.svg`
 }

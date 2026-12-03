@@ -5,7 +5,7 @@ import { CONFIG_KEYS, CONFIG_ROOT } from '~/constants'
 import { defaultConfig } from '~/defaults'
 
 /**
- * Get user dracula-icons configuration
+ * Get user adaptative-icons configuration
  * @returns explicitly set configuration keys
  */
 export function getConfig(): Partial<Config> {
@@ -25,7 +25,7 @@ export function getConfig(): Partial<Config> {
 }
 
 /**
- * Reset dracula-icons configuration
+ * Reset adaptative-icons configuration
  * Deletes keys from `settings.json`
  */
 export async function resetConfig() {
