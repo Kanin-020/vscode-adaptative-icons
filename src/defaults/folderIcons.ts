@@ -138,6 +138,9 @@ const folderIcons: FolderIcons = {
   'circle-ci': {
     folderNames: ['.circleci'],
   },
+  'claude': {
+    folderNames: ['.claude'],
+  },
   'client': {
     folderNames: [
       'client',
@@ -412,6 +415,9 @@ const folderIcons: FolderIcons = {
   },
   'gamemaker': {
     folderNames: ['gamemaker', 'gamemaker2'],
+  },
+  'gemini': {
+    folderNames: ['.gemini'],
   },
   'git': {
     folderNames: [

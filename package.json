@@ -121,6 +121,7 @@
   "scripts": {
     "build": "tsx scripts/build.ts",
     "catwalk": "tsx scripts/catwalk.ts",
+    "demo": "tsx scripts/demo.ts",
     "icons:optimize": "tsx scripts/icons/optimize.ts",
     "icons:preview": "tsx scripts/icons/preview.ts",
     "icons": "pnpm run --sequential '/^icons:.*/'",

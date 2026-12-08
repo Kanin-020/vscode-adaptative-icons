@@ -387,7 +387,7 @@ const fileIcons: FileIcons = {
     fileExtensions: ['cdc'],
   },
   'cakephp': {
-    fileNames: ['bin/cake'],
+    fileNames: ['cake'],
   },
   'capacitor': {
     fileNames: [
@@ -427,6 +427,12 @@ const fileIcons: FileIcons = {
   },
   'circle-ci': {
     fileNames: ['circle.yml'],
+  },
+  'claude': {
+    fileNames: [
+      'claude.md',
+      'claude.local.md',
+    ],
   },
   'clojure': {
     languageIds: ['clojure'],
@@ -523,6 +529,9 @@ const fileIcons: FileIcons = {
       'contributing.txt',
       'contributing',
     ],
+  },
+  'copilot': {
+    fileNames: ['copilot-instructions.md'],
   },
   'cpp': {
     languageIds: ['cpp'],
@@ -882,6 +891,7 @@ const fileIcons: FileIcons = {
   },
   'electron': {
     fileNames: [
+      'electron-builder.yml',
       'dev-app-update.yml',
       'electron-builder.config.js',
       'electron-builder.config.ts',
@@ -889,7 +899,6 @@ const fileIcons: FileIcons = {
       'electron-builder.json5',
       'electron-builder.toml',
       'electron-builder.yaml',
-      'electron-builder.yml',
       'electron-forge.json',
       'electron-forge.yaml',
       'electron-forge.yml',
@@ -1140,6 +1149,9 @@ const fileIcons: FileIcons = {
       'release-please-config.json',
       '.release-please-manifest.json',
     ],
+  },
+  'gemini': {
+    fileNames: ['gemini.md'],
   },
   'git-cliff': {
     fileNames: ['cliff.toml'],
@@ -1890,6 +1902,13 @@ const fileIcons: FileIcons = {
   'maven': {
     fileExtensions: ['maven.config', 'jvm.config', 'pom.xml'],
   },
+  'mcp': {
+    fileNames: [
+      '.mcp.json',
+      'mcp.json',
+      'mcp.jsonc',
+    ],
+  },
   'mdbook': {
     fileNames: ['book.toml'],
   },
@@ -2120,6 +2139,12 @@ const fileIcons: FileIcons = {
   'odin': {
     languageIds: ['odin'],
     fileExtensions: ['odin'],
+  },
+  'openai': {
+    fileNames: [
+      'agents.md',
+      'codex.md',
+    ],
   },
   'opentofu': {
     languageIds: ['opentofu'],
@@ -3551,10 +3576,6 @@ const fileIcons: FileIcons = {
   },
   'workflow': {
     languageIds: ['github-actions-workflow'],
-    fileExtensions: [
-      'workflows/yml',
-      'workflows/yaml',
-    ],
   },
   'wrangler': {
     fileNames: [
