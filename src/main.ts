@@ -1,15 +1,41 @@
 import type { ExtensionContext } from 'vscode'
 import type { ColorName } from '~/types/colorName'
-import { commands, window, workspace } from 'vscode'
+import { commands, ProgressLocation, window, workspace } from 'vscode'
 import { COMMANDS, CONFIG_KEYS, CONFIG_ROOT, PALETTE_HASH_KEY } from '~/constants'
 import { getActivePalette } from '~/hooks/activeTheme'
 import { getConfig, isDefaultConfig, resetConfig } from '~/hooks/configuration'
 import { isFreshInstall, promptToReload } from '~/hooks/interactions'
-import { updateThemes } from '~/hooks/updateThemes'
+import { hasCompiledIcons, updateThemes } from '~/hooks/updateThemes'
 import { iconHash } from '~/utils/icons'
 
 let syncing: Promise<void> | undefined
 let resync = false
+let regenerating: Promise<unknown> = Promise.resolve()
+
+/**
+ * Settings selecting the active color theme
+ * The theme picker applies the theme (and fires `onDidChangeActiveColorTheme`)
+ * before writing `workbench.colorTheme`, so listening to these settings is the
+ * only reliable way to read the palette of the new theme
+ */
+const THEME_SETTINGS = [
+  'workbench.colorTheme',
+  'workbench.preferredDarkColorTheme',
+  'workbench.preferredLightColorTheme',
+  'workbench.preferredHighContrastColorTheme',
+  'workbench.preferredHighContrastLightColorTheme',
+  'window.autoDetectColorScheme',
+] as const
+
+/**
+ * Run regenerations one at a time so they never delete or overwrite each other's icons
+ * @param task regeneration to run
+ */
+function queue<T>(task: () => Promise<T>) {
+  const run = regenerating.then(task, task)
+  regenerating = run.then(() => undefined, () => undefined)
+  return run
+}
 
 /**
  * Signature stored in global state, including the extension version
@@ -24,40 +50,59 @@ function signature(context: ExtensionContext, hash: string) {
  * @param context current extension context
  * @param icons should icon files be regenerated
  * @param palette palette to compile icons with
+ * @param notify show the user that icons are being generated
  * @returns whether the regeneration succeeded
  */
 async function regenerate(
   context: ExtensionContext,
   icons: boolean,
   palette?: Record<ColorName, string>,
+  notify = false,
 ) {
-  try {
-    const hash = await updateThemes(context, icons, palette)
-    await context.globalState.update(PALETTE_HASH_KEY, signature(context, hash))
-    return true
-  }
-  catch {
-    return false
-  }
+  return queue(async () => {
+    try {
+      const compile = () => updateThemes(context, icons, palette)
+      const hash = notify
+        ? await window.withProgress(
+            {
+              location: ProgressLocation.Notification,
+              title: 'Adaptative Icons: Generating icons for the current theme…',
+            },
+            compile,
+          )
+        : await compile()
+
+      await context.globalState.update(PALETTE_HASH_KEY, signature(context, hash))
+      return true
+    }
+    catch {
+      return false
+    }
+  })
 }
 
 /**
  * Recompile icons while the active color theme keeps changing
  * @param context current extension context
+ * @param notify show the user that icons are being generated
  */
-async function syncLoop(context: ExtensionContext) {
+async function syncLoop(context: ExtensionContext, notify = false) {
   while (true) {
     resync = false
 
     const palette = await getActivePalette()
+    const hash = iconHash(getConfig(), palette)
 
-    if (context.globalState.get(PALETTE_HASH_KEY) === signature(context, iconHash(getConfig(), palette))) {
+    if (
+      context.globalState.get(PALETTE_HASH_KEY) === signature(context, hash)
+      && await hasCompiledIcons(context, hash)
+    ) {
       if (!resync)
         return
       continue
     }
 
-    if (!await regenerate(context, true, palette))
+    if (!await regenerate(context, true, palette, notify))
       return
 
     if (!resync)
@@ -69,14 +114,15 @@ async function syncLoop(context: ExtensionContext) {
  * Recompile icons when the active color theme no longer matches the generated ones
  * A change received while compiling sets `resync`, so the last theme always wins
  * @param context current extension context
+ * @param notify show the user that icons are being generated
  */
-function syncWithTheme(context: ExtensionContext) {
+function syncWithTheme(context: ExtensionContext, notify = false) {
   if (syncing) {
     resync = true
     return syncing
   }
 
-  syncing = syncLoop(context).finally(() => {
+  syncing = syncLoop(context, notify).finally(() => {
     syncing = undefined
 
     if (resync)
@@ -92,11 +138,11 @@ function syncWithTheme(context: ExtensionContext) {
  */
 export async function activate(context: ExtensionContext) {
   if (await isFreshInstall(context) && !isDefaultConfig()) {
-    if (await regenerate(context, true))
+    if (await regenerate(context, true, undefined, true))
       await promptToReload()
   }
   else {
-    await syncWithTheme(context)
+    await syncWithTheme(context, true)
   }
 
   context.subscriptions.push(
@@ -113,6 +159,7 @@ export async function activate(context: ExtensionContext) {
       else if (
         event.affectsConfiguration('workbench.colorCustomizations')
         || event.affectsConfiguration('editor.tokenColorCustomizations')
+        || THEME_SETTINGS.some(key => event.affectsConfiguration(key))
       ) {
         await syncWithTheme(context)
       }
