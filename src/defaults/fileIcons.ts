@@ -14,6 +14,31 @@ const fileIcons: FileIcons = {
   '3d': {
     fileExtensions: ['fbx', 'glb', 'gltf', 'ma', 'mb', 'obj', 'prc', 'stl', 'u3d', 'usd'],
   },
+  'abap': {
+    fileExtensions: [
+      'abap',
+      'acds',
+      'asddls',
+    ],
+  },
+
+  'abc': {
+    fileExtensions: ['abc'],
+  },
+
+  'actionscript': {
+    fileExtensions: ['as'],
+  },
+
+  'ada': {
+    fileExtensions: [
+      'ada',
+      'adb',
+      'ads',
+      'ali',
+    ],
+  },
+
   'adobe-ae': {
     fileExtensions: ['aep'],
   },
@@ -27,12 +52,24 @@ const fileIcons: FileIcons = {
       'indb',
     ],
   },
+  'adobe-illustrator': {
+    fileExtensions: ['ait'],
+  },
+
+  'adobe-photoshop': {
+    fileExtensions: ['psdt'],
+  },
+
   'adobe-ps': {
     fileExtensions: [
       'psd',
       'psb',
     ],
   },
+  'adobe-swc': {
+    fileExtensions: ['swc'],
+  },
+
   'adobe-xd': {
     fileExtensions: ['xd'],
   },
@@ -57,12 +94,30 @@ const fileIcons: FileIcons = {
     languageIds: ['amber'],
     fileExtensions: ['ab', 'amber'],
   },
+  'amplify': {
+    fileNames: ['amplify.yml'],
+  },
+
   'android': {
     fileNames: ['androidmanifest.xml'],
     fileExtensions: [
       'apk',
       'smali',
       'dex',
+    ],
+  },
+
+  'angular-interceptor': {
+    fileExtensions: [
+      'interceptor.ts',
+      'interceptor.js',
+    ],
+  },
+
+  'angular-resolver': {
+    fileExtensions: [
+      'resolver.ts',
+      'resolver.js',
     ],
   },
   'angular': {
@@ -74,6 +129,7 @@ const fileIcons: FileIcons = {
       'ng-package.json',
     ],
   },
+
   'ansible-lint': {
     fileNames: [
       '.ansible-lint',
@@ -81,9 +137,11 @@ const fileIcons: FileIcons = {
       'ansible-lint.yaml',
     ],
   },
+
   'antlr': {
     fileExtensions: ['g4'],
   },
+
   'apache': {
     fileNames: [
       'maven.config',
@@ -94,47 +152,80 @@ const fileIcons: FileIcons = {
       'thrift',
     ],
   },
+
   'api-blueprint': {
     fileExtensions: [
       'apib',
       'apiblueprint',
     ],
   },
+
   'apl': {
     fileExtensions: [
       'apl',
     ],
   },
+
   'apollo': {
     fileNames: [
       'apollo.config.js',
       'apollo.config.ts',
     ],
   },
+
   'apple': {
     fileNames: [
       'apple-app-site-association',
       'apple-developer-merchantid-domain-association',
     ],
   },
+
+  'applescript': {
+    fileExtensions: [
+      'applescript',
+      'ipa',
+    ],
+  },
+
   'apps-script': {
     fileExtensions: [
       'gs',
     ],
   },
+
   'appveyor': {
     fileNames: [
       '.appveyor.yml',
       'appveyor.yml',
     ],
   },
+
+  'appwrite': {
+    fileNames: [
+      'appwrite.json',
+      'appwrite.js',
+      'appwrite.ts',
+    ],
+  },
+
+  'architecture': {
+    fileNames: [
+      'architecture.md',
+      'architecture.rst',
+      'architecture.txt',
+      'architecture',
+    ],
+  },
+
   'arduino': {
     languageIds: ['arduino'],
     fileExtensions: ['ino'],
   },
+
   'asciidoc': {
     fileExtensions: ['adoc', 'asciidoc'],
   },
+
   'assembly': {
     fileExtensions: [
       'asm',
@@ -151,6 +242,7 @@ const fileIcons: FileIcons = {
       'binsource',
     ],
   },
+
   'astro-config': {
     fileNames: [
       'astro.config.js',
@@ -161,10 +253,16 @@ const fileIcons: FileIcons = {
       'astro.config.mts',
     ],
   },
+
   'astro': {
     fileExtensions: ['astro'],
     languageIds: ['astro'],
   },
+
+  'astyle': {
+    fileNames: ['.astylerc'],
+  },
+
   'audio': {
     fileExtensions: [
       'aac',
@@ -182,11 +280,26 @@ const fileIcons: FileIcons = {
       'wv',
     ],
   },
+
   'aurelia': {
     fileNames: [
       'aurelia.json',
     ],
   },
+
+  'authors': {
+    fileNames: [
+      'authors.md',
+      'authors.rst',
+      'authors.txt',
+      'authors',
+      'contributors.md',
+      'contributors.rst',
+      'contributors.txt',
+      'contributors',
+    ],
+  },
+
   'auto': {
     fileNames: [
       '.autorc',
@@ -199,16 +312,19 @@ const fileIcons: FileIcons = {
       'auto-config.js',
     ],
   },
+
   'autohotkey': {
     fileExtensions: ['ahk'],
     languageIds: ['ahk'],
   },
+
   'autoit': {
     fileExtensions: [
       'au3',
       'a3x',
     ],
   },
+
   'azure-pipelines': {
     fileNames: [
       'azure-pipelines.yml',
@@ -223,6 +339,11 @@ const fileIcons: FileIcons = {
       'azure-pipelines-main.yaml',
     ],
   },
+
+  'azure': {
+    fileExtensions: ['azcli'],
+  },
+
   'babel': {
     fileNames: [
       '.babelrc',
@@ -243,12 +364,14 @@ const fileIcons: FileIcons = {
       'babel-plugin-macros.config.js',
     ],
   },
+
   'ballerina': {
     fileExtensions: [
       'bal',
       'balx',
     ],
   },
+
   'bash': {
     languageIds: [
       'awk',
@@ -284,6 +407,7 @@ const fileIcons: FileIcons = {
       'pre-push',
     ],
   },
+
   'batch': {
     languageIds: ['bat'],
     fileExtensions: [
@@ -291,10 +415,46 @@ const fileIcons: FileIcons = {
       'cmd',
     ],
   },
+
   'bazel': {
     fileExtensions: ['bzl', 'bazel'],
     fileNames: ['.bazelrc'],
   },
+
+  'bbx': {
+    fileExtensions: ['bbx'],
+  },
+
+  'beancount': {
+    fileExtensions: [
+      'beancount',
+      'bean',
+    ],
+  },
+
+  'bench-js': {
+    fileExtensions: [
+      'bench.js',
+      'bench.cjs',
+      'bench.mjs',
+    ],
+  },
+
+  'bench-jsx': {
+    fileExtensions: [
+      'bench.jsx',
+      'bench.tsx',
+    ],
+  },
+
+  'bench-ts': {
+    fileExtensions: [
+      'bench.ts',
+      'bench.cts',
+      'bench.mts',
+    ],
+  },
+
   'benchmark': {
     fileNames: [
       'benchmark.md',
@@ -305,6 +465,19 @@ const fileIcons: FileIcons = {
       'benchmarks.txt',
     ],
   },
+
+  'bibliography': {
+    fileExtensions: [
+      'bbl',
+      'bcf',
+      'blg',
+    ],
+  },
+
+  'bibtex-style': {
+    fileExtensions: ['bst'],
+  },
+
   'bicep': {
     languageIds: ['bicep'],
     fileExtensions: [
@@ -313,27 +486,41 @@ const fileIcons: FileIcons = {
     ],
     fileNames: ['bicepconfig.json'],
   },
+
   'binary': {
     languageIds: ['code-text-binary'],
     fileExtensions: ['bin'],
   },
+
   'biome': {
     fileNames: ['biome.json', 'biome.jsonc'],
   },
+
   'bitbucket': {
     fileNames: [
       'bitbucket-pipelines.yaml',
       'bitbucket-pipelines.yml',
     ],
   },
+
   'bithound': {
     fileNames: [
       '.bithoundrc',
     ],
   },
+
+  'blender': {
+    fileExtensions: [
+      'blend',
+      'blend1',
+      'blend2',
+    ],
+  },
+
   'blink': {
     fileExtensions: ['blink'],
   },
+
   'blitz': {
     fileNames: [
       'blitz.config.js',
@@ -341,32 +528,54 @@ const fileIcons: FileIcons = {
       '.blitz.config.compiled.js',
     ],
   },
+
   'bower': {
     fileNames: [
       '.bowerrc',
       'bower.json',
     ],
   },
+
+  'brainfuck': {
+    fileExtensions: [
+      'b',
+      'bf',
+    ],
+  },
+
   'browserslist': {
     fileNames: [
       'browserslist',
       '.browserslistrc',
     ],
   },
+
+  'bruno': {
+    fileExtensions: ['bru'],
+  },
+
   'buck': {
     fileNames: [
       '.buckconfig',
     ],
   },
+
+  'bucklescript': {
+    fileExtensions: ['cmj'],
+  },
+
   'buildkite': {
     fileNames: ['buildkite.yml', 'buildkite.yaml'],
   },
+
   'bun-lock': {
     fileNames: ['bun.lock', 'bun.lockb'],
   },
+
   'bun': {
     fileNames: ['bunfig.toml'],
   },
+
   'c': {
     languageIds: ['c'],
     fileExtensions: [
@@ -375,32 +584,64 @@ const fileIcons: FileIcons = {
       'mi',
     ],
   },
+
+  'c3': {
+    fileExtensions: ['c3'],
+  },
+
   'cabal': {
     fileExtensions: ['cabal'],
     fileNames: ['cabal.project'],
   },
+
   'caddy': {
     fileExtensions: ['caddyfile'],
     fileNames: ['caddyfile'],
   },
+
   'cadence': {
     fileExtensions: ['cdc'],
   },
+
+  'cairo': {
+    fileExtensions: ['cairo'],
+  },
+
+  'cake': {
+    fileExtensions: ['cake'],
+  },
+
   'cakephp': {
     fileNames: ['cake'],
   },
+
   'capacitor': {
     fileNames: [
       'capacitor.config.json',
       'capacitor.config.ts',
     ],
   },
+
+  'capnp': {
+    fileExtensions: ['capnp'],
+  },
+
   'cargo-lock': {
     fileNames: ['cargo.lock'],
   },
+
   'cargo': {
     fileNames: ['cargo.toml'],
   },
+
+  'cbx': {
+    fileExtensions: ['cbx'],
+  },
+
+  'cds': {
+    fileExtensions: ['cds'],
+  },
+
   'certificate': {
     fileExtensions: [
       'cer',
@@ -410,6 +651,7 @@ const fileIcons: FileIcons = {
       'entitlements',
     ],
   },
+
   'changelog': {
     fileNames: [
       'changelog',
@@ -422,18 +664,45 @@ const fileIcons: FileIcons = {
       'changes.txt',
     ],
   },
+
+  'chess': {
+    fileExtensions: [
+      'pgn',
+      'fen',
+    ],
+  },
+
+  'chromatic': {
+    fileNames: ['chromatic.config.json'],
+  },
+
   'chromium': {
     fileExtensions: ['crx'],
   },
+
   'circle-ci': {
     fileNames: ['circle.yml'],
   },
+
+  'citation': {
+    fileNames: ['citation.cff'],
+  },
+
+  'clangd': {
+    fileNames: ['.clangd'],
+  },
+
   'claude': {
     fileNames: [
       'claude.md',
       'claude.local.md',
     ],
   },
+
+  'cline': {
+    fileNames: ['.clinerules'],
+  },
+
   'clojure': {
     languageIds: ['clojure'],
     fileExtensions: [
@@ -442,12 +711,18 @@ const fileIcons: FileIcons = {
       'cljc',
     ],
   },
+
+  'cloudfoundry': {
+    fileNames: ['.cfignore'],
+  },
+
   'cmake-in': {
     fileExtensions: [
       'cmake.in',
       'mk.in',
     ],
   },
+
   'cmake': {
     fileExtensions: ['cmake'],
     fileNames: [
@@ -455,6 +730,14 @@ const fileIcons: FileIcons = {
       'cmakecache.txt',
     ],
   },
+
+  'coala': {
+    fileExtensions: [
+      'coarc',
+      'coafile',
+    ],
+  },
+
   'cobol': {
     languageIds: ['cobol'],
     fileExtensions: [
@@ -462,24 +745,29 @@ const fileIcons: FileIcons = {
       'cbl',
     ],
   },
+
   'cocoapods-lock': {
     fileNames: [
       'podfile.lock',
     ],
   },
+
   'cocoapods': {
     fileNames: [
       'podfile',
     ],
   },
+
   'coconut': {
     fileExtensions: [
       'coco',
     ],
   },
+
   'code-climate': {
     fileNames: ['.codeclimate.yml'],
   },
+
   'code-of-conduct': {
     fileNames: [
       'code_of_conduct.md',
@@ -487,15 +775,25 @@ const fileIcons: FileIcons = {
       'code_of_conduct',
     ],
   },
+
   'codecov': {
     fileNames: [
       '.codecov.yml',
       'codecov.yml',
     ],
   },
+
   'codeowners': {
     fileNames: ['codeowners', 'owners'],
   },
+
+  'coderabbit-ai': {
+    fileNames: [
+      '.coderabbit.yml',
+      '.coderabbit.yaml',
+    ],
+  },
+
   'coffeescript': {
     languageIds: ['coffeescript'],
     fileExtensions: [
@@ -504,6 +802,37 @@ const fileIcons: FileIcons = {
       'iced',
     ],
   },
+
+  'coldfusion': {
+    fileExtensions: [
+      'cfml',
+      'cfc',
+      'lucee',
+      'cfm',
+    ],
+  },
+
+  'coloredpetrinets': {
+    fileExtensions: [
+      'cpn',
+      'pnml',
+    ],
+  },
+
+  'commitizen': {
+    fileNames: [
+      '.czrc',
+      '.cz.json',
+      '.cz.toml',
+      '.cz.yaml',
+      '.cz.yml',
+      'cz.json',
+      'cz.toml',
+      'cz.yaml',
+      'cz.yml',
+    ],
+  },
+
   'commitlint': {
     fileNames: [
       '.commitlintrc',
@@ -522,6 +851,62 @@ const fileIcons: FileIcons = {
       'commitlint.config.cts',
     ],
   },
+
+  'concourse': {
+    fileNames: ['concourse.yml'],
+  },
+
+  'console': {
+    fileNames: [
+      '.hushlogin',
+      'APKBUILD',
+      'PKGBUILD',
+      'bashrc_Apple_Terminal',
+      'zlogin',
+      'zlogout',
+      'zprofile',
+      'zshenv',
+      'zshrc',
+      'zshrc_Apple_Terminal',
+    ],
+    fileExtensions: [
+      'exp',
+      'nu',
+      'xsh',
+      'bash_aliases',
+      'bash_login',
+      'bash_logout',
+      'bash_profile',
+      'bashrc',
+      'cshrc',
+      'ebuild',
+      'eclass',
+      'profile',
+      'tcshrc',
+      'xprofile',
+      'xsession',
+      'xsessionrc',
+      'yash_profile',
+      'yashrc',
+      'zlogin',
+      'zlogout',
+      'zprofile',
+      'zsh-theme',
+      'zshenv',
+      'zshrc',
+    ],
+  },
+
+  'container': {
+    fileNames: [
+      'devcontainer-lock.json',
+    ],
+  },
+
+  'context': {
+    fileExtensions: ['ctx'],
+  },
+
   'contributing': {
     fileNames: [
       'contributing.md',
@@ -530,9 +915,18 @@ const fileIcons: FileIcons = {
       'contributing',
     ],
   },
+
+  'controller': {
+    fileExtensions: [
+      'controller.js',
+      'controller.ts',
+    ],
+  },
+
   'copilot': {
     fileNames: ['copilot-instructions.md'],
   },
+
   'cpp': {
     languageIds: ['cpp'],
     fileExtensions: [
@@ -545,10 +939,21 @@ const fileIcons: FileIcons = {
       'ii',
     ],
   },
+
+  'credits': {
+    fileNames: [
+      'credits.md',
+      'credits.rst',
+      'credits.txt',
+      'credits',
+    ],
+  },
+
   'crystal': {
     languageIds: ['crystal', 'ecr'],
     fileExtensions: ['cr', 'ecr'],
   },
+
   'csharp': {
     languageIds: ['csharp'],
     fileExtensions: [
@@ -557,6 +962,7 @@ const fileIcons: FileIcons = {
       'csharp',
     ],
   },
+
   'cspell': {
     fileNames: [
       'cspell.json',
@@ -571,13 +977,16 @@ const fileIcons: FileIcons = {
       'cspell.config.yaml',
     ],
   },
+
   'css-map': {
     fileExtensions: ['css.map'],
   },
+
   'css': {
     languageIds: ['css'],
     fileExtensions: ['css'],
   },
+
   'csv': {
     languageIds: [
       'csv',
@@ -591,6 +1000,7 @@ const fileIcons: FileIcons = {
       'psv',
     ],
   },
+
   'cucumber': {
     languageIds: ['cucumber'],
     fileExtensions: [
@@ -598,6 +1008,7 @@ const fileIcons: FileIcons = {
       'features',
     ],
   },
+
   'cuda': {
     languageIds: ['cuda-cpp'],
     fileExtensions: [
@@ -605,19 +1016,23 @@ const fileIcons: FileIcons = {
       'cuh',
     ],
   },
+
   'cue': {
     languageIds: ['cue'],
     fileExtensions: ['cue'],
   },
+
   'cursor-ignore': {
     fileNames: [
       '.cursorignore',
       '.cursorindexingignore',
     ],
   },
+
   'cursor': {
     fileNames: ['.cursorrules'],
   },
+
   'cypress': {
     fileNames: [
       'cypress.json',
@@ -628,13 +1043,16 @@ const fileIcons: FileIcons = {
       'cypress.config.mjs',
     ],
   },
+
   'd': {
     languageIds: ['d'],
     fileExtensions: ['d', 'di'],
   },
+
   'darklua': {
     fileExtensions: ['darklua.json', 'darklua.json5'],
   },
+
   'dart-generated': {
     fileExtensions: [
       'config.dart',
@@ -643,10 +1061,12 @@ const fileIcons: FileIcons = {
       'g.dart',
     ],
   },
+
   'dart': {
     languageIds: ['dart'],
     fileExtensions: ['dart'],
   },
+
   'database': {
     languageIds: ['sql'],
     fileExtensions: [
@@ -667,21 +1087,41 @@ const fileIcons: FileIcons = {
       'dat',
     ],
   },
+
+  'deepsource': {
+    fileNames: ['.deepsource.toml'],
+  },
+
+  'denizenscript': {
+    fileExtensions: ['dsc'],
+  },
+
   'deno_lock': {
     fileNames: ['deno.lock'],
   },
+
   'deno': {
     fileNames: [
       'deno.json',
       'deno.jsonc',
     ],
   },
+
   'dependabot': {
     fileNames: [
       'dependabot.yml',
       'dependabot.yaml',
     ],
   },
+
+  'dependencies-update': {
+    fileExtensions: [
+      'ncurc.json',
+      'ncurc.yml',
+      'ncurc.js',
+    ],
+  },
+
   'detox': {
     fileNames: [
       '.detoxrc',
@@ -691,12 +1131,14 @@ const fileIcons: FileIcons = {
       'detox.config.json',
     ],
   },
+
   'devcontainer': {
     fileNames: [
       'devcontainer.json',
       '.devcontainer.json',
     ],
   },
+
   'dhall': {
     languageIds: ['dhall'],
     fileExtensions: [
@@ -704,9 +1146,19 @@ const fileIcons: FileIcons = {
       'dhallb',
     ],
   },
+
   'diff': {
     languageIds: ['diff'],
   },
+
+  'dinophp': {
+    fileExtensions: [
+      'bubble',
+      'html.bubble',
+      'php.bubble',
+    ],
+  },
+
   'disc': {
     fileExtensions: [
       'iso',
@@ -719,6 +1171,7 @@ const fileIcons: FileIcons = {
       'qed',
     ],
   },
+
   'django': {
     languageIds: [
       'django-html',
@@ -726,6 +1179,15 @@ const fileIcons: FileIcons = {
     ],
     fileExtensions: ['djt'],
   },
+
+  'dll': {
+    fileExtensions: [
+      'dll',
+      'ilk',
+      'so',
+    ],
+  },
+
   'docker-compose': {
     fileExtensions: [
       'docker-compose.yml',
@@ -804,12 +1266,14 @@ const fileIcons: FileIcons = {
       'compose.worker.yml',
     ],
   },
+
   'docker-ignore': {
     fileExtensions: [
       'dockerignore',
       'containerignore',
     ],
   },
+
   'docker': {
     fileExtensions: [
       'dockerfile',
@@ -849,6 +1313,11 @@ const fileIcons: FileIcons = {
       'containerfile.worker',
     ],
   },
+
+  'doctex-installer': {
+    fileExtensions: ['ins'],
+  },
+
   'docusaurus': {
     fileNames: [
       'docusaurus.config.js',
@@ -857,6 +1326,7 @@ const fileIcons: FileIcons = {
       'docusaurus.config.ts',
     ],
   },
+
   'dotjs': {
     fileExtensions: [
       'def',
@@ -864,31 +1334,73 @@ const fileIcons: FileIcons = {
       'jst',
     ],
   },
+
   'drawio': {
     fileExtensions: [
       'drawio',
       'dio',
     ],
   },
+
   'drizzle-orm': {
     fileNames: [
       'drizzle.config.ts',
       'drizzle.config.js',
     ],
   },
+
+  'drizzle': {
+    fileNames: [
+      'drizzle.config.dev.ts',
+      'drizzle.config.prod.ts',
+      'drizzle.config.dev.js',
+      'drizzle.config.prod.js',
+      'drizzle.config.json',
+      'drizzle.config.dev.json',
+      'drizzle.config.prod.json',
+    ],
+  },
+
+  'drone': {
+    fileNames: ['.drone.yml'],
+    fileExtensions: ['drone.yml'],
+  },
+
   'dub-selections': {
     fileNames: ['dub.selections.json'],
   },
+
   'dub': {
     fileNames: ['dub.json', 'dub.sdl'],
   },
+
+  'duc': {
+    fileNames: ['duc.fbs'],
+    fileExtensions: ['duc'],
+  },
+
+  'dune': {
+    fileNames: [
+      'dune',
+      'dune-project',
+      'dune-workspace',
+      'dune-workspace.dev',
+    ],
+  },
+
+  'edge': {
+    fileExtensions: ['edge'],
+  },
+
   'editorconfig': {
     languageIds: ['editorconfig'],
     fileNames: ['.editorconfig'],
   },
+
   'ejs': {
     fileExtensions: ['ejs'],
   },
+
   'electron': {
     fileNames: [
       'electron-builder.yml',
@@ -912,6 +1424,7 @@ const fileIcons: FileIcons = {
       'forge.config.ts',
     ],
   },
+
   'eleventy': {
     fileNames: [
       '.eleventy.js',
@@ -921,6 +1434,7 @@ const fileIcons: FileIcons = {
       '.eleventyignore',
     ],
   },
+
   'elixir': {
     languageIds: ['elixir'],
     fileExtensions: [
@@ -931,10 +1445,30 @@ const fileIcons: FileIcons = {
       'heex',
     ],
   },
+
   'elm': {
     languageIds: ['elm'],
     fileExtensions: ['elm'],
   },
+
+  'email': {
+    fileExtensions: [
+      'edb',
+      'eml',
+      'emlx',
+      'ics',
+      'mbox',
+      'msg',
+      'oft',
+      'olm',
+      'ost',
+      'p7s',
+      'pst',
+      'rpmsg',
+      'tnef',
+    ],
+  },
+
   'ember': {
     fileNames: [
       '.ember-cli',
@@ -942,6 +1476,7 @@ const fileIcons: FileIcons = {
       'ember-cli-builds.js',
     ],
   },
+
   'env': {
     fileExtensions: ['env'],
     fileNames: [
@@ -975,19 +1510,23 @@ const fileIcons: FileIcons = {
       '.env.cat',
     ],
   },
+
   'envrc': {
     fileNames: ['.envrc'],
   },
+
   'epub': {
     fileExtensions: [
       'epub',
       'epub3',
     ],
   },
+
   'erlang': {
     languageIds: ['erlang'],
     fileExtensions: ['erl'],
   },
+
   'esbuild': {
     fileNames: [
       'esbuild.js',
@@ -1000,12 +1539,14 @@ const fileIcons: FileIcons = {
       'esbuild.config.mjs',
     ],
   },
+
   'eslint-ignore': {
     fileNames: [
       '.eslintignore',
       '.eslintcache,',
     ],
   },
+
   'eslint': {
     fileNames: [
       '.eslintrc.js',
@@ -1025,12 +1566,29 @@ const fileIcons: FileIcons = {
       'eslint.config.mts',
     ],
   },
+
+  'excalidraw': {
+    fileNames: [
+      'excalidraw',
+      'excalidraw.json',
+      'excalidraw.svg',
+      'excalidraw.png',
+    ],
+    fileExtensions: [
+      'excalidraw',
+      'excalidraw.json',
+      'excalidraw.svg',
+      'excalidraw.png',
+    ],
+  },
+
   'exe': {
     fileExtensions: [
       'exe',
       'msi',
     ],
   },
+
   'fastlane': {
     fileNames: [
       'fastfile',
@@ -1042,12 +1600,15 @@ const fileIcons: FileIcons = {
       'gymfile',
     ],
   },
+
   'favicon': {
     fileNames: ['favicon.ico'],
   },
+
   'figma': {
     fileExtensions: ['fig'],
   },
+
   'firebase': {
     fileNames: [
       'firebase.json',
@@ -1057,11 +1618,17 @@ const fileIcons: FileIcons = {
       'firestore.indexes.json',
     ],
   },
+
+  'flash': {
+    fileExtensions: ['swf'],
+  },
+
   'flow': {
     fileNames: [
       '.flowconfig',
     ],
   },
+
   'flutter': {
     fileNames: [
       '.flutter-plugins',
@@ -1069,6 +1636,7 @@ const fileIcons: FileIcons = {
       '.metadata',
     ],
   },
+
   'font': {
     fileExtensions: [
       'woff',
@@ -1088,12 +1656,14 @@ const fileIcons: FileIcons = {
       'mrf',
     ],
   },
+
   'foreman': {
     fileNames: [
       'foreman.toml',
       'aftman.toml',
     ],
   },
+
   'forth': {
     languageIds: ['forth'],
     fileExtensions: [
@@ -1102,6 +1672,7 @@ const fileIcons: FileIcons = {
       'frt',
     ],
   },
+
   'fortran': {
     fileExtensions: [
       'f',
@@ -1113,6 +1684,18 @@ const fileIcons: FileIcons = {
       'for',
     ],
   },
+
+  'foxpro': {
+    fileExtensions: [
+      'fxp',
+      'prg',
+    ],
+  },
+
+  'freemarker': {
+    fileExtensions: ['ftl'],
+  },
+
   'fsharp': {
     languageIds: ['fsharp'],
     fileExtensions: [
@@ -1121,15 +1704,36 @@ const fileIcons: FileIcons = {
       'fsi',
     ],
   },
+
+  'fusebox': {
+    fileNames: ['fuse.js'],
+  },
+
   'fvm': {
     fileNames: [
       '.fvmrc',
       'fvm_config.json',
     ],
   },
+
   'gamemaker': {
     fileExtensions: ['gml', 'yy', 'yyp', 'yyz'],
   },
+
+  'garden': {
+    fileNames: [
+      'garden.yml',
+      'garden.yaml',
+      'project.garden.yml',
+      'project.garden.yaml',
+      '.gardenignore',
+    ],
+    fileExtensions: [
+      'garden.yml',
+      'garden.yaml',
+    ],
+  },
+
   'gatsby': {
     fileNames: [
       'gatsby-config.js',
@@ -1144,18 +1748,26 @@ const fileIcons: FileIcons = {
       'gatsby-ssr.tsx',
     ],
   },
+
   'gcp': {
     fileNames: [
       'release-please-config.json',
       '.release-please-manifest.json',
     ],
   },
+
+  'gemini-ai': {
+    fileNames: ['.aiexclude'],
+  },
+
   'gemini': {
     fileNames: ['gemini.md'],
   },
+
   'git-cliff': {
     fileNames: ['cliff.toml'],
   },
+
   'git': {
     languageIds: [
       'git',
@@ -1185,25 +1797,42 @@ const fileIcons: FileIcons = {
       'git-history',
     ],
   },
+
   'gitbook': {
     fileNames: ['.gitbook.yaml'],
   },
+
   'gitlab': {
     fileExtensions: [
       'gitlab-ci.yml',
       'gitlab-ci.yaml',
     ],
   },
+
   'gitpod': {
     fileNames: ['.gitpod.yml'],
   },
+
   'gleam-config': {
     fileNames: ['gleam.toml'],
   },
+
   'gleam': {
     fileExtensions: ['gleam'],
     languageIds: ['gleam'],
   },
+
+  'gnuplot': {
+    fileExtensions: [
+      'gnu',
+      'gnuplot',
+      'gp',
+      'gpi',
+      'plt',
+      'plot',
+    ],
+  },
+
   'go-mod': {
     fileNames: [
       'go.mod',
@@ -1212,6 +1841,7 @@ const fileIcons: FileIcons = {
       'go.work.sum',
     ],
   },
+
   'go-template': {
     fileExtensions: [
       'tmpl',
@@ -1222,10 +1852,12 @@ const fileIcons: FileIcons = {
       'go.html',
     ],
   },
+
   'go': {
     languageIds: ['go'],
     fileExtensions: ['go'],
   },
+
   'godot-assets': {
     fileExtensions: [
       'godot',
@@ -1244,10 +1876,19 @@ const fileIcons: FileIcons = {
       '_sc_',
     ],
   },
+
   'godot': {
     languageIds: ['gdscript'],
     fileExtensions: ['gd'],
   },
+
+  'google': {
+    fileNames: [
+      'google-services.json',
+      'GoogleService-Info.plist',
+    ],
+  },
+
   'gradle': {
     fileExtensions: ['gradle'],
     fileNames: [
@@ -1256,6 +1897,20 @@ const fileIcons: FileIcons = {
       'gradle-wrapper.properties',
     ],
   },
+
+  'grafana-alloy': {
+    fileExtensions: ['alloy'],
+  },
+
+  'grain': {
+    fileExtensions: ['gr'],
+  },
+
+  'graphcool': {
+    fileNames: ['project.graphcool'],
+    fileExtensions: ['graphcool'],
+  },
+
   'graphql': {
     languageIds: ['graphql'],
     fileExtensions: [
@@ -1281,13 +1936,29 @@ const fileIcons: FileIcons = {
       'graphql.config.yml',
     ],
   },
+
   'gridsome': {
     fileNames: ['gridsome.config.js', 'gridsome.server.js'],
   },
+
   'groovy': {
     languageIds: ['groovy'],
     fileExtensions: ['groovy'],
   },
+
+  'grunt': {
+    fileNames: [
+      'gruntfile.js',
+      'gruntfile.ts',
+      'gruntfile.cjs',
+      'gruntfile.cts',
+      'gruntfile.coffee',
+      'gruntfile.babel.js',
+      'gruntfile.babel.ts',
+      'gruntfile.babel.coffee',
+    ],
+  },
+
   'gulp': {
     fileNames: [
       'gulpfile.js',
@@ -1298,9 +1969,15 @@ const fileIcons: FileIcons = {
       'gulpfile.babel.js',
     ],
   },
+
   'h': {
     fileExtensions: ['h'],
   },
+
+  'hack': {
+    fileNames: ['.hhconfig'],
+  },
+
   'hacking': {
     fileNames: [
       'hacking.md',
@@ -1308,10 +1985,12 @@ const fileIcons: FileIcons = {
       'hacking',
     ],
   },
+
   'haml': {
     languageIds: ['haml'],
     fileExtensions: ['haml'],
   },
+
   'handlebars': {
     languageIds: ['handlebars'],
     fileExtensions: [
@@ -1319,20 +1998,39 @@ const fileIcons: FileIcons = {
       'mustache',
     ],
   },
+
+  'happo': {
+    fileNames: [
+      '.happo.js',
+      '.happo.mjs',
+      '.happo.cjs',
+    ],
+  },
+
   'hardhat': {
     fileNames: [
       'hardhat.config.js',
       'hardhat.config.ts',
     ],
   },
+
   'hare': {
     languageIds: ['hare'],
     fileExtensions: ['ha'],
   },
+
+  'harmonix': {
+    fileNames: [
+      'harmonix.config.js',
+      'harmonix.config.ts',
+    ],
+  },
+
   'haskell': {
     languageIds: ['haskell'],
     fileExtensions: ['hs'],
   },
+
   'haxe': {
     languageIds: [
       'haxe',
@@ -1340,18 +2038,30 @@ const fileIcons: FileIcons = {
     ],
     fileExtensions: ['hx'],
   },
+
   'hcl': {
     fileExtensions: ['hcl'],
   },
+
   'helm': {
     fileNames: [
       '.helmignore',
       'chart.lock',
     ],
   },
+
   'heroku': {
     fileNames: ['procfile'],
   },
+
+  'hex': {
+    fileExtensions: ['hex'],
+  },
+
+  'hip': {
+    fileExtensions: ['hip'],
+  },
+
   'histoire': {
     fileNames: [
       'histoire.config.ts',
@@ -1360,16 +2070,29 @@ const fileIcons: FileIcons = {
       '.histoire.ts',
     ],
   },
+
   'hjson': {
     languageIds: ['hjson'],
     fileExtensions: ['hjson'],
   },
+
+  'horusec': {
+    fileNames: ['horusec-config.json'],
+    fileExtensions: ['horusec-config.json'],
+  },
+
+  'hosts': {
+    fileNames: ['hosts'],
+  },
+
   'hpp': {
     fileExtensions: ['hh', 'hpp', 'hxx', 'h++', 'hp', 'tcc', 'inl'],
   },
+
   'htaccess': {
     fileNames: ['.htaccess'],
   },
+
   'html': {
     languageIds: ['html'],
     fileExtensions: [
@@ -1380,6 +2103,7 @@ const fileIcons: FileIcons = {
       'asp',
     ],
   },
+
   'http': {
     fileExtensions: [
       'http',
@@ -1387,9 +2111,15 @@ const fileIcons: FileIcons = {
     ],
     fileNames: ['CNAME'],
   },
+
   'huff': {
     fileExtensions: ['huff'],
   },
+
+  'huggingface': {
+    fileExtensions: ['safetensors'],
+  },
+
   'hugo': {
     fileNames: [
       'hugo.toml',
@@ -1397,9 +2127,15 @@ const fileIcons: FileIcons = {
       'hugo.json',
     ],
   },
+
   'humans': {
     fileNames: ['humans.txt'],
   },
+
+  'hurl': {
+    fileExtensions: ['hurl'],
+  },
+
   'husky': {
     fileNames: [
       '.huskyrc',
@@ -1410,12 +2146,29 @@ const fileIcons: FileIcons = {
       '.huskyrc.yml',
     ],
   },
+
   'i18n': {
     fileExtensions: ['pot', 'po', 'mo', 'lang', 'strings'],
   },
+
   'icon': {
     fileExtensions: ['ico', 'icns'],
   },
+
+  'idris': {
+    fileExtensions: [
+      'idr',
+      'ibc',
+    ],
+  },
+
+  'ifanr-cloud': {
+    fileNames: [
+      '.mincloudrc',
+      '.qa-mincloudrc',
+    ],
+  },
+
   'image': {
     fileExtensions: [
       'png',
@@ -1468,18 +2221,52 @@ const fileIcons: FileIcons = {
       'pnm',
     ],
   },
+
+  'imba': {
+    fileExtensions: ['imba'],
+  },
+
+  'installation': {
+    fileNames: [
+      'install',
+      'installation',
+    ],
+  },
+
+  'instructions': {
+    fileExtensions: [
+      'instructions.md',
+      'instruction.md',
+    ],
+  },
+
   'ionic': {
     fileNames: [
       'ionic.config.json',
       '.io-config.json',
     ],
   },
+
+  'istanbul': {
+    fileNames: [
+      '.nycrc',
+      '.nycrc.json',
+      '.nycrc.yaml',
+      '.nycrc.yml',
+      'nyc.config.js',
+      'nyc.config.cjs',
+      '.istanbul.yml',
+    ],
+  },
+
   'java-class': {
     fileExtensions: ['class'],
   },
+
   'java-jar': {
     fileExtensions: ['jar'],
   },
+
   'java': {
     languageIds: ['java'],
     fileExtensions: [
@@ -1487,10 +2274,12 @@ const fileIcons: FileIcons = {
       'jsp',
     ],
   },
+
   'javascript-config': {
     fileNames: ['jsconfig.json'],
     fileExtensions: ['jsconfig.json'],
   },
+
   'javascript-map': {
     fileExtensions: [
       'js.map',
@@ -1498,10 +2287,12 @@ const fileIcons: FileIcons = {
       'cjs.map',
     ],
   },
+
   'javascript-react': {
     languageIds: ['javascriptreact'],
     fileExtensions: ['jsx'],
   },
+
   'javascript-test': {
     fileExtensions: [
       'spec.js',
@@ -1522,6 +2313,7 @@ const fileIcons: FileIcons = {
       'cy.jsx',
     ],
   },
+
   'javascript': {
     languageIds: ['javascript'],
     fileExtensions: [
@@ -1531,10 +2323,12 @@ const fileIcons: FileIcons = {
       'mjs',
     ],
   },
+
   'jenkins': {
     fileExtensions: ['jenkinsfile', 'jenkins'],
     fileNames: ['jenkinsfile'],
   },
+
   'jest': {
     fileNames: [
       'jest.config.js',
@@ -1579,6 +2373,7 @@ const fileIcons: FileIcons = {
       'jest.preset.json',
     ],
   },
+
   'jinja': {
     languageIds: ['jinja'],
     fileExtensions: [
@@ -1588,9 +2383,11 @@ const fileIcons: FileIcons = {
       'jinja-html',
     ],
   },
+
   'json-schema': {
     fileExtensions: ['schema.json'],
   },
+
   'json': {
     fileExtensions: [
       'json',
@@ -1611,26 +2408,39 @@ const fileIcons: FileIcons = {
       '.whitesource',
     ],
   },
+
+  'jsr': {
+    fileNames: [
+      'jsr.json',
+      'jsr.jsonc',
+    ],
+  },
+
   'juce': {
     fileExtensions: ['jucer'],
   },
+
   'jule': {
     languageIds: ['jule'],
     fileExtensions: ['jule'],
     fileNames: ['jule.mod'],
   },
+
   'julia': {
     languageIds: ['julia'],
     fileExtensions: ['jl'],
   },
+
   'jupyter': {
     languageIds: ['jupyter'],
     fileExtensions: ['ipynb'],
   },
+
   'just': {
     fileExtensions: ['just'],
     fileNames: ['justfile', '.justfile'],
   },
+
   'karma': {
     fileNames: [
       'karma.conf.js',
@@ -1642,10 +2452,21 @@ const fileIcons: FileIcons = {
       'karma-main.ts',
     ],
   },
+
+  'kcl': {
+    fileNames: [
+      'kcl.mod',
+      'kcl.yaml',
+      'kcl.yml',
+    ],
+    fileExtensions: ['k'],
+  },
+
   'kdl': {
     languageIds: ['kdl'],
     fileExtensions: ['kdl'],
   },
+
   'key': {
     fileExtensions: [
       'pub',
@@ -1658,9 +2479,25 @@ const fileIcons: FileIcons = {
     ],
     fileNames: ['.htpasswd'],
   },
+
+  'keystatic': {
+    fileNames: [
+      'keystatic.config.tsx',
+      'keystatic.config.ts',
+      'keystatic.config.jsx',
+      'keystatic.config.js',
+    ],
+  },
+
   'kivy': {
     fileExtensions: ['kv'],
   },
+
+  'kl': {
+    fileNames: ['.kl'],
+    fileExtensions: ['kl'],
+  },
+
   'knip': {
     fileNames: [
       'knip.json',
@@ -1672,12 +2509,14 @@ const fileIcons: FileIcons = {
       'knip.config.js',
     ],
   },
+
   'kotlin': {
     fileExtensions: [
       'kt',
       'kts',
     ],
   },
+
   'kubernetes': {
     fileNames: [
       'k8s.yml',
@@ -1688,6 +2527,15 @@ const fileIcons: FileIcons = {
       '.k8s.yaml',
     ],
   },
+
+  'kusto': {
+    fileExtensions: ['kql'],
+  },
+
+  'label': {
+    fileNames: ['tags'],
+  },
+
   'laravel': {
     fileExtensions: [
       'blade.php',
@@ -1695,6 +2543,7 @@ const fileIcons: FileIcons = {
     ],
     fileNames: ['artisan'],
   },
+
   'latex': {
     languageIds: [
       'tex',
@@ -1709,16 +2558,58 @@ const fileIcons: FileIcons = {
       'ltx',
     ],
   },
+
   'latte': {
     fileExtensions: ['latte'],
   },
+
+  'lbx': {
+    fileExtensions: ['lbx'],
+  },
+
+  'lean': {
+    fileExtensions: ['lean'],
+  },
+
+  'lefthook': {
+    fileNames: [
+      '.lefthook-local.json',
+      '.lefthook-local.toml',
+      '.lefthook-local.yaml',
+      '.lefthook-local.yml',
+      '.lefthook.json',
+      '.lefthook.toml',
+      '.lefthook.yaml',
+      '.lefthook.yml',
+      '.lefthookrc',
+      'lefthook-local.json',
+      'lefthook-local.toml',
+      'lefthook-local.yaml',
+      'lefthook-local.yml',
+      'lefthook.json',
+      'lefthook.toml',
+      'lefthook.yaml',
+      'lefthook.yml',
+      'lefthookrc',
+    ],
+  },
+
   'lerna': {
     fileNames: ['lerna.json'],
   },
+
   'less': {
     languageIds: ['less'],
     fileExtensions: ['less'],
   },
+
+  'liara': {
+    fileNames: [
+      'liara.json',
+      '.liaraignore',
+    ],
+  },
+
   'lib': {
     languageIds: [
       'bibtex',
@@ -1729,6 +2620,7 @@ const fileIcons: FileIcons = {
       'bib',
     ],
   },
+
   'license': {
     fileNames: [
       'copying',
@@ -1763,6 +2655,7 @@ const fileIcons: FileIcons = {
       'licence.txt',
     ],
   },
+
   'lighthouse': {
     fileNames: [
       '.lighthouserc.js',
@@ -1775,6 +2668,11 @@ const fileIcons: FileIcons = {
       'lighthouserc.yaml',
     ],
   },
+
+  'lilypond': {
+    fileExtensions: ['ly'],
+  },
+
   'lint-staged': {
     fileNames: [
       '.lintstagedrc',
@@ -1795,11 +2693,13 @@ const fileIcons: FileIcons = {
       'lint-staged.config.cts',
     ],
   },
+
   'liquid': {
     fileExtensions: ['liquid'],
     fileNames: ['.liquidrc.json', '.liquidrc'],
     languageIds: ['liquid'],
   },
+
   'lisp': {
     fileExtensions: [
       'lisp',
@@ -1808,64 +2708,94 @@ const fileIcons: FileIcons = {
       'fast',
     ],
   },
+
   'literate': {
     fileExtensions: ['lhs'],
   },
+
   'livescript': {
     languageIds: ['livescript'],
     fileExtensions: ['ls'],
   },
+
   'log': {
     languageIds: ['log'],
     fileExtensions: ['log'],
   },
+
+  'lolcode': {
+    fileExtensions: ['lol'],
+  },
+
   'lottie': {
     fileExtensions: ['lottie'],
   },
+
   'lua-check': {
     fileNames: ['.luacheckrc'],
   },
+
   'lua-client': {
     fileExtensions: ['client.lua'],
   },
+
   'lua-rocks': {
     fileNames: ['.rock', '.rockspec'],
   },
+
   'lua-server': {
     fileExtensions: ['server.lua'],
   },
+
   'lua-test': {
     fileExtensions: ['spec.lua', 'test.lua'],
   },
+
   'lua': {
     languageIds: ['lua'],
     fileExtensions: ['lua'],
   },
+
   'luau-check': {
     fileNames: ['selene.toml', 'selene.yml', 'selene.yaml'],
   },
+
   'luau-client': {
     fileExtensions: ['client.luau'],
   },
+
   'luau-config': {
     fileNames: ['.luaurc'],
   },
+
   'luau-server': {
     fileExtensions: ['server.luau'],
   },
+
   'luau-test': {
     fileExtensions: ['spec.luau', 'test.luau'],
   },
+
   'luau': {
     fileExtensions: ['luau'],
   },
+
+  'lyric': {
+    fileExtensions: ['lrc'],
+  },
+
+  'macaulay2': {
+    fileExtensions: ['m2'],
+  },
+
   'macos': {
     fileNames: ['.ds_store'],
   },
+
   'mail': {
-    fileExtensions: ['.ics'],
     fileNames: ['.mailmap'],
   },
+
   'makefile': {
     languageIds: ['makefile'],
     fileExtensions: ['mk'],
@@ -1875,12 +2805,23 @@ const fileIcons: FileIcons = {
       'kbuild',
     ],
   },
+
   'mantle': {
     fileNames: ['mantle.yml', '.mantle-state.yml'],
   },
+
+  'markdoc': {
+    fileExtensions: [
+      'mdoc',
+      'markdoc',
+      'markdoc.md',
+    ],
+  },
+
   'markdown-mdx': {
     fileExtensions: ['mdx'],
   },
+
   'markdown': {
     languageIds: ['markdown'],
     fileExtensions: [
@@ -1889,19 +2830,38 @@ const fileIcons: FileIcons = {
       'rst',
     ],
   },
+
+  'markdownlint': {
+    fileNames: [
+      '.markdownlint.json',
+      '.markdownlint.jsonc',
+      '.markdownlint.yaml',
+      '.markdownlint.yml',
+      '.markdownlint-cli2.jsonc',
+      '.markdownlint-cli2.yaml',
+      '.markdownlint-cli2.cjs',
+      '.markdownlint-cli2.mjs',
+      '.markdownlintignore',
+    ],
+  },
+
   'marko': {
     fileExtensions: ['marko'],
   },
+
   'mathematica': {
     fileExtensions: ['nb'],
   },
+
   'matlab': {
     languageIds: ['matlab'],
     fileExtensions: ['m', 'mat'],
   },
+
   'maven': {
     fileExtensions: ['maven.config', 'jvm.config', 'pom.xml'],
   },
+
   'mcp': {
     fileNames: [
       '.mcp.json',
@@ -1909,9 +2869,15 @@ const fileIcons: FileIcons = {
       'mcp.jsonc',
     ],
   },
+
   'mdbook': {
     fileNames: ['book.toml'],
   },
+
+  'mdsvex': {
+    fileExtensions: ['svx'],
+  },
+
   'mercurial': {
     fileNames: [
       '.hg',
@@ -1922,12 +2888,18 @@ const fileIcons: FileIcons = {
       'mercurial.ini',
     ],
   },
+
+  'merlin': {
+    fileExtensions: ['merlin'],
+  },
+
   'mermaid': {
     fileExtensions: [
       'mmd',
       'mermaid',
     ],
   },
+
   'meson': {
     fileNames: [
       'meson.build',
@@ -1935,19 +2907,61 @@ const fileIcons: FileIcons = {
     ],
     fileExtensions: ['wrap'],
   },
+
   'metro': {
     fileNames: ['metro.config.js', 'metro.config.ts'],
   },
+
   'midi': {
     fileExtensions: ['mid', 'midi'],
   },
+
+  'minecraft-fabric': {
+    fileNames: ['fabric.mod.json'],
+  },
+
+  'minecraft': {
+    fileNames: [
+      '.mcattributes',
+      '.mcdefinitions',
+      '.mcignore',
+    ],
+    fileExtensions: [
+      'mcfunction',
+      'mcmeta',
+      'mcr',
+      'mca',
+      'mcgame',
+      'mclevel',
+      'mcworld',
+      'mine',
+      'mus',
+      'mcstructure',
+      'mcpack',
+      'mcaddon',
+      'mctemplate',
+      'mcproject',
+    ],
+  },
+
   'mint': {
     fileExtensions: ['mint'],
   },
+
+  'mist': {
+    fileExtensions: [
+      'mist.js',
+      'mist.ts',
+      'mist.jsx',
+      'mist.tsx',
+    ],
+  },
+
   'mjml': {
     fileExtensions: ['mjml'],
     fileNames: ['.mjmlconfig'],
   },
+
   'mocha': {
     fileNames: [
       'mocha.opts',
@@ -1958,6 +2972,7 @@ const fileIcons: FileIcons = {
       '.mocharc.jsonc',
     ],
   },
+
   'modernizr': {
     fileNames: [
       '.modernizrrc',
@@ -1965,18 +2980,27 @@ const fileIcons: FileIcons = {
       '.modernizrrc.json',
     ],
   },
+
   'mojo': {
     fileExtensions: ['mojo', '🔥'],
   },
+
   'moonrepo': {
     fileNames: ['moon.yml', 'moon.yaml'],
   },
+
   'moonscript': {
     fileExtensions: ['moon'],
   },
+
   'moonwave': {
     fileNames: ['moonwave.toml'],
   },
+
+  'mrpack': {
+    fileExtensions: ['mrpack'],
+  },
+
   'ms-excel': {
     fileExtensions: [
       'xlsx',
@@ -1989,6 +3013,7 @@ const fileIcons: FileIcons = {
       'ods',
     ],
   },
+
   'ms-powerpoint': {
     fileExtensions: [
       'pptx',
@@ -2003,6 +3028,7 @@ const fileIcons: FileIcons = {
       'ppa',
     ],
   },
+
   'ms-word': {
     fileExtensions: [
       'doc',
@@ -2014,6 +3040,7 @@ const fileIcons: FileIcons = {
       'odt',
     ],
   },
+
   'msbuild': {
     fileNames: [
       'directory.build.props',
@@ -2022,12 +3049,47 @@ const fileIcons: FileIcons = {
       'directory.packages.props',
     ],
   },
+
+  'mxml': {
+    fileExtensions: ['mxml'],
+  },
+
+  'nano-staged': {
+    fileNames: [
+      '.nano-staged.js',
+      'nano-staged.js',
+      '.nano-staged.cjs',
+      'nano-staged.cjs',
+      '.nano-staged.mjs',
+      'nano-staged.mjs',
+      '.nano-staged.json',
+      'nano-staged.json',
+      '.nanostagedrc',
+    ],
+  },
+
   'nativescript': {
     fileNames: [
       'nativescript.config.ts',
       'nativescript.config.js',
     ],
   },
+
+  'ndst': {
+    fileExtensions: [
+      'ndst.yml',
+      'ndst.yaml',
+      'ndst.json',
+    ],
+  },
+
+  'nest-module': {
+    fileExtensions: [
+      'module.ts',
+      'module.js',
+    ],
+  },
+
   'nest': {
     fileNames: [
       'nest-cli.json',
@@ -2036,6 +3098,7 @@ const fileIcons: FileIcons = {
       '.nestconfig.json',
     ],
   },
+
   'netlify': {
     fileNames: [
       'netlify.json',
@@ -2044,6 +3107,7 @@ const fileIcons: FileIcons = {
       'netlify.toml',
     ],
   },
+
   'next': {
     fileNames: [
       'next.config.js',
@@ -2052,9 +3116,11 @@ const fileIcons: FileIcons = {
       'next.config.mts',
     ],
   },
+
   'nextflow': {
     fileExtensions: ['nf'],
   },
+
   'nginx': {
     fileNames: ['nginx.conf'],
     fileExtensions: [
@@ -2063,6 +3129,34 @@ const fileIcons: FileIcons = {
       'nginxconfig',
     ],
   },
+
+  'ngrx-actions': {
+    fileExtensions: ['actions.ts'],
+  },
+
+  'ngrx-effects': {
+    fileExtensions: ['effects.ts'],
+  },
+
+  'ngrx-entity': {
+    fileNames: ['.entity'],
+  },
+
+  'ngrx-reducer': {
+    fileExtensions: [
+      'reducer.ts',
+      'rootReducer.ts',
+    ],
+  },
+
+  'ngrx-selectors': {
+    fileExtensions: ['selectors.ts'],
+  },
+
+  'ngrx-state': {
+    fileExtensions: ['state.ts'],
+  },
+
   'nim': {
     languageIds: [
       'nim',
@@ -2073,31 +3167,39 @@ const fileIcons: FileIcons = {
       'nimble',
     ],
   },
+
   'ninja': {
     fileExtensions: ['ninja'],
   },
+
   'nix-lock': {
     fileNames: ['flake.lock'],
   },
+
   'nix': {
     languageIds: ['nix'],
     fileExtensions: ['nix'],
   },
+
   'nodemon': {
     fileNames: [
       'nodemon.json',
       'nodemon-debug.json',
     ],
   },
+
   'npm-ignore': {
     fileNames: ['.npmignore'],
   },
+
   'npm-lock': {
     fileNames: ['package-lock.json'],
   },
+
   'npm': {
     fileNames: ['.npmrc'],
   },
+
   'nuget': {
     fileNames: [
       'nuget.config',
@@ -2106,6 +3208,7 @@ const fileIcons: FileIcons = {
     ],
     fileExtensions: ['nupkg'],
   },
+
   'nunjucks': {
     languageIds: ['nunjucks'],
     fileExtensions: [
@@ -2113,9 +3216,11 @@ const fileIcons: FileIcons = {
       'nunjucks',
     ],
   },
+
   'nuxt-ignore': {
     fileNames: ['.nuxtignore'],
   },
+
   'nuxt': {
     fileNames: [
       '.nuxtrc',
@@ -2123,12 +3228,19 @@ const fileIcons: FileIcons = {
       'nuxt.config.ts',
     ],
   },
+
   'nx-ignore': {
     fileNames: ['.nxignore'],
   },
+
   'nx': {
     fileNames: ['nx.json'],
   },
+
+  'objective-cpp': {
+    fileExtensions: ['mm'],
+  },
+
   'ocaml': {
     fileExtensions: [
       'ml',
@@ -2136,24 +3248,80 @@ const fileIcons: FileIcons = {
       'cmx',
     ],
   },
+
   'odin': {
     languageIds: ['odin'],
     fileExtensions: ['odin'],
   },
+
+  'ollama': {
+    fileNames: ['Modelfile'],
+  },
+
+  'onnx': {
+    fileExtensions: ['onnx'],
+  },
+
+  'opa': {
+    fileExtensions: ['rego'],
+  },
+
+  'opam': {
+    fileExtensions: ['opam'],
+  },
+
   'openai': {
     fileNames: [
       'agents.md',
       'codex.md',
     ],
   },
+
+  'openapi': {
+    fileNames: [
+      'openapi.json',
+      'openapi.yml',
+      'openapi.yaml',
+    ],
+    fileExtensions: [
+      'openapi.json',
+      'openapi.yml',
+      'openapi.yaml',
+    ],
+  },
+
+  'opencode': {
+    fileNames: [
+      'opencode.json',
+      'opencode.jsonc',
+    ],
+  },
+
   'opentofu': {
     languageIds: ['opentofu'],
     fileExtensions: ['tofu', 'tofu.json'],
   },
+
   'org': {
     languageIds: ['org'],
     fileExtensions: ['org'],
   },
+
+  'otne': {
+    fileExtensions: ['otne'],
+  },
+
+  'oxc': {
+    fileNames: [
+      '.oxlintrc.json',
+      '.oxlintrc.jsonc',
+      '.oxfmtrc.json',
+      '.oxfmtrc.jsonc',
+      'oxlint.config.ts',
+      'oxfmt.config.ts',
+    ],
+  },
+
   'package-json': {
     fileNames: [
       'package.json',
@@ -2162,6 +3330,29 @@ const fileIcons: FileIcons = {
       '.node-version',
     ],
   },
+
+  'packship': {
+    fileNames: [
+      '.packshiprc',
+      '.packshiprc.json',
+      '.packshiprc.js',
+      '.packshiprc.ts',
+      'packship.config.js',
+      'packship.config.ts',
+      'packship.config.mjs',
+      'packship.config.mts',
+      'packship.config.json',
+    ],
+  },
+
+  'palette': {
+    fileExtensions: [
+      'pal',
+      'gpl',
+      'act',
+    ],
+  },
+
   'panda-css': {
     fileNames: [
       'panda.config.ts',
@@ -2171,13 +3362,24 @@ const fileIcons: FileIcons = {
       'panda.config.cjs',
     ],
   },
+
+  'parcel': {
+    fileNames: ['.parcelrc'],
+  },
+
   'parse': {
     fileNames: ['.parse.local', '.parse.project'],
   },
+
+  'pascal': {
+    fileExtensions: ['pas'],
+  },
+
   'pawn': {
     languageIds: ['pawn'],
     fileExtensions: ['pwn', 'amx'],
   },
+
   'payload': {
     fileNames: [
       'payload.config.js',
@@ -2186,15 +3388,33 @@ const fileIcons: FileIcons = {
       'payload.config.mts',
     ],
   },
+
   'pdf': {
     fileExtensions: ['pdf'],
   },
+
   'pdm-lock': {
     fileNames: ['pdm.lock'],
   },
+
   'pdm': {
     fileNames: ['pdm.toml', '.pdm-python'],
   },
+
+  'peg': {
+    fileExtensions: [
+      'peg',
+      'cleanpeg',
+      'pegjs',
+      'pest',
+      'gram',
+    ],
+  },
+
+  'percy': {
+    fileNames: ['.percy.yml'],
+  },
+
   'perl': {
     languageIds: [
       'perl',
@@ -2217,12 +3437,15 @@ const fileIcons: FileIcons = {
       'pm6',
     ],
   },
+
   'pesde-lock': {
     fileNames: ['pesde.lock'],
   },
+
   'pesde': {
     fileNames: ['pesde.toml'],
   },
+
   'php-cs-fixer': {
     fileNames: [
       '.php_cs',
@@ -2233,13 +3456,16 @@ const fileIcons: FileIcons = {
       '.php-cs-fixer.dist.php',
     ],
   },
+
   'php': {
     languageIds: ['php'],
     fileExtensions: ['php'],
   },
+
   'phpstan': {
     fileNames: ['phpstan.neon', 'phpstan.neon.dist', 'phpstan.dist.neon'],
   },
+
   'phpunit': {
     fileNames: [
       '.phpunit.result.cache',
@@ -2250,6 +3476,7 @@ const fileIcons: FileIcons = {
       'phpunit-watcher.yml.dist',
     ],
   },
+
   'phrase': {
     fileNames: [
       '.phrase.yml',
@@ -2258,21 +3485,39 @@ const fileIcons: FileIcons = {
       '.phraseapp.yaml',
     ],
   },
+
   'phtml': {
     fileExtensions: ['phtml'],
   },
+
   'pinejs': {
     fileExtensions: ['pine'],
   },
+
+  'pipeline': {
+    fileExtensions: ['pipeline'],
+  },
+
   'pixi-lock': {
     fileNames: ['pixi.lock'],
   },
+
   'pixi': {
     fileNames: ['pixi.toml'],
   },
+
+  'pkl': {
+    fileNames: [
+      'PklProject',
+      'PklProject.deps.json',
+    ],
+    fileExtensions: ['pkl'],
+  },
+
   'plantuml': {
     fileExtensions: ['pu', 'puml', 'plantuml'],
   },
+
   'plastic': {
     fileNames: [
       'plastic.branchexplorer',
@@ -2282,6 +3527,7 @@ const fileIcons: FileIcons = {
       'plastic.workspaces',
     ],
   },
+
   'playwright': {
     fileNames: [
       'playwright.config.js',
@@ -2295,6 +3541,7 @@ const fileIcons: FileIcons = {
       'playwright-ct.config.ts',
     ],
   },
+
   'plop': {
     fileNames: [
       'plopfile.js',
@@ -2303,18 +3550,22 @@ const fileIcons: FileIcons = {
       'plopfile.ts',
     ],
   },
+
   'pnpm-lock': {
     fileNames: ['pnpm-lock.yaml'],
   },
+
   'pnpm': {
     fileNames: [
       'pnpm-workspace.yaml',
       '.pnpmfile.cjs',
     ],
   },
+
   'poetry-lock': {
     fileNames: ['poetry.lock'],
   },
+
   'postcss': {
     languageIds: ['postcss'],
     fileExtensions: [
@@ -2338,6 +3589,7 @@ const fileIcons: FileIcons = {
       '.postcssrc.yml',
     ],
   },
+
   'posthtml': {
     fileNames: [
       'posthtml.config.js',
@@ -2347,6 +3599,7 @@ const fileIcons: FileIcons = {
       '.posthtmlrc.yml',
     ],
   },
+
   'powershell': {
     languageIds: ['powershell'],
     fileExtensions: [
@@ -2358,12 +3611,14 @@ const fileIcons: FileIcons = {
       'pssc',
     ],
   },
+
   'pre-commit': {
     fileNames: [
       '.pre-commit-config.yaml',
       '.pre-commit-hooks.yaml',
     ],
   },
+
   'premake': {
     fileNames: [
       'premake4.lua',
@@ -2371,9 +3626,11 @@ const fileIcons: FileIcons = {
       'premake.lua',
     ],
   },
+
   'prettier-ignore': {
     fileNames: ['.prettierignore'],
   },
+
   'prettier': {
     fileNames: [
       '.prettierrc',
@@ -2396,6 +3653,7 @@ const fileIcons: FileIcons = {
       '.prettierrc.toml',
     ],
   },
+
   'prisma': {
     fileNames: [
       'prisma.config.ts',
@@ -2408,10 +3666,12 @@ const fileIcons: FileIcons = {
     ],
     fileExtensions: ['prisma'],
   },
+
   'processing': {
     languageIds: ['processing'],
     fileExtensions: ['pde'],
   },
+
   'prolog': {
     languageIds: ['prolog'],
     fileExtensions: [
@@ -2419,6 +3679,14 @@ const fileIcons: FileIcons = {
       'pro',
     ],
   },
+
+  'prompt': {
+    fileExtensions: [
+      'prompt.md',
+      'prompts.md',
+    ],
+  },
+
   'properties': {
     languageIds: [
       'ini',
@@ -2441,13 +3709,26 @@ const fileIcons: FileIcons = {
       'cfg',
     ],
   },
+
   'proto': {
     languageIds: ['proto'],
     fileExtensions: ['proto'],
   },
+
   'prototools': {
     fileNames: ['.prototools'],
   },
+
+  'protractor': {
+    fileNames: [
+      'protractor.conf.js',
+      'protractor.conf.ts',
+      'protractor.conf.coffee',
+      'protractor.config.js',
+      'protractor.config.ts',
+    ],
+  },
+
   'pug': {
     languageIds: ['jade'],
     fileExtensions: [
@@ -2460,10 +3741,12 @@ const fileIcons: FileIcons = {
       '.pug-lintrc.json',
     ],
   },
+
   'puppet': {
     languageIds: ['puppet'],
     fileExtensions: ['pp', 'epp'],
   },
+
   'puppeteer': {
     fileNames: [
       '.puppeteerrc.cjs,',
@@ -2475,6 +3758,14 @@ const fileIcons: FileIcons = {
       'puppeteer.config.cjs',
     ],
   },
+
+  'purescript': {
+    fileExtensions: [
+      'pure',
+      'purs',
+    ],
+  },
+
   'python-compiled': {
     fileExtensions: [
       'pyc',
@@ -2482,6 +3773,7 @@ const fileIcons: FileIcons = {
       'pyd',
     ],
   },
+
   'python-config': {
     fileNames: [
       'pyproject.toml',
@@ -2491,6 +3783,7 @@ const fileIcons: FileIcons = {
       '.python-version',
     ],
   },
+
   'python-misc': {
     fileExtensions: ['whl'],
     fileNames: [
@@ -2500,16 +3793,45 @@ const fileIcons: FileIcons = {
       '.pylintrc',
     ],
   },
+
   'python': {
     languageIds: ['python'],
     fileExtensions: ['py'],
   },
+
+  'pytorch': {
+    fileExtensions: [
+      'pt',
+      'pth',
+      'pwf',
+    ],
+  },
+
+  'qsharp': {
+    fileExtensions: ['qs'],
+  },
+
+  'quarto': {
+    fileExtensions: ['qmd'],
+  },
+
   'quasar': {
     fileNames: ['quasar.conf.js', 'quasar.config.js'],
   },
+
+  'quokka': {
+    fileExtensions: [
+      'quokka.js',
+      'quokka.ts',
+      'quokka.jsx',
+      'quokka.tsx',
+    ],
+  },
+
   'qwik': {
     fileNames: ['qwik.config.ts'],
   },
+
   'r': {
     languageIds: [
       'r',
@@ -2520,9 +3842,15 @@ const fileIcons: FileIcons = {
     ],
     fileNames: ['.rhistory'],
   },
+
   'racket': {
     fileExtensions: ['rkt'],
   },
+
+  'raml': {
+    fileExtensions: ['raml'],
+  },
+
   'razor': {
     languageIds: [
       'razor',
@@ -2533,9 +3861,22 @@ const fileIcons: FileIcons = {
       'vbhtml',
     ],
   },
+
+  'rbxmk': {
+    fileExtensions: [
+      'rbxmk.lua',
+      'rbxmk.luau',
+    ],
+  },
+
+  'rc': {
+    fileExtensions: ['rc'],
+  },
+
   'rdata': {
     fileExtensions: ['rdata'],
   },
+
   'readme': {
     fileNames: [
       'readme.md',
@@ -2544,6 +3885,7 @@ const fileIcons: FileIcons = {
       'readme',
     ],
   },
+
   'reason': {
     languageIds: [
       'reason',
@@ -2554,18 +3896,96 @@ const fileIcons: FileIcons = {
       'rei',
     ],
   },
+
+  'red': {
+    fileExtensions: ['red'],
+  },
+
+  'redux-action': {
+    fileNames: [
+      'action.js',
+      'actions.js',
+      'action.ts',
+      'actions.ts',
+    ],
+    fileExtensions: [
+      'action.js',
+      'actions.js',
+      'action.ts',
+    ],
+  },
+
+  'redux-reducer': {
+    fileNames: [
+      'reducer.js',
+      'reducers.js',
+      'reducer.ts',
+      'reducers.ts',
+    ],
+    fileExtensions: [
+      'reducer.js',
+      'reducers.js',
+      'reducers.ts',
+    ],
+  },
+
+  'redux-selector': {
+    fileNames: [
+      'selector.js',
+      'selectors.js',
+      'selector.ts',
+      'selectors.ts',
+    ],
+    fileExtensions: [
+      'selector.js',
+      'selectors.js',
+      'selector.ts',
+    ],
+  },
+
+  'redux-store': {
+    fileNames: [
+      'store.js',
+      'store.ts',
+    ],
+    fileExtensions: [
+      'store.js',
+      'store.ts',
+    ],
+  },
+
   'redwood': {
     fileNames: ['redwood.toml'],
   },
+
+  'regedit': {
+    fileExtensions: ['reg'],
+  },
+
   'release': {
     fileNames: ['.goreleaser.yaml'],
   },
+
+  'remark': {
+    fileNames: [
+      '.remarkrc',
+      '.remarkrc.cjs',
+      '.remarkrc.js',
+      '.remarkrc.json',
+      '.remarkrc.mjs',
+      '.remarkrc.yaml',
+      '.remarkrc.yml',
+      '.remarkignore',
+    ],
+  },
+
   'remix': {
     fileNames: [
       'remix.config.js',
       'remix.config.ts',
     ],
   },
+
   'renovate': {
     fileNames: [
       '.renovaterc',
@@ -2575,38 +3995,68 @@ const fileIcons: FileIcons = {
       'renovate.json5',
     ],
   },
+
   'replit': {
     fileNames: ['.replit'],
   },
+
+  'rescript-interface': {
+    fileExtensions: ['resi'],
+  },
+
   'rescript': {
     languageIds: ['rescript'],
     fileExtensions: ['res'],
   },
+
   'restql': {
     fileExtensions: ['rql', 'restql'],
   },
+
   'riot': {
     languageIds: ['riot'],
     fileExtensions: ['riot'],
   },
+
   'rmd': {
     fileExtensions: ['rmd'],
   },
+
+  'roadmap': {
+    fileNames: [
+      'roadmap.md',
+      'roadmap.txt',
+      'timeline.md',
+      'timeline.txt',
+      'milestones.md',
+      'milestones.txt',
+    ],
+  },
+
   'roblox': {
     fileExtensions: ['rbxl', 'rbxlx', 'rbxm', 'rbxmx'],
   },
+
+  'robot': {
+    fileExtensions: ['robot'],
+  },
+
   'robots': {
     fileNames: ['robots.txt'],
   },
+
   'rocket': {
     fileNames: ['rocket.toml'],
   },
+
   'rojo': {
     fileNames: ['rojo.json', 'default.project.json'],
   },
+
   'rokit': {
     fileNames: ['rokit.toml'],
   },
+
   'rollup': {
     fileNames: [
       'rollup.config.js',
@@ -2632,27 +4082,73 @@ const fileIcons: FileIcons = {
       'rollup.config.prod.vendor.ts',
     ],
   },
+
   'rome': {
     fileNames: ['rome.json'],
   },
+
+  'routing': {
+    fileNames: [
+      'router.js',
+      'router.jsx',
+      'router.ts',
+      'router.tsx',
+      'route.js',
+      'route.jsx',
+      'route.ts',
+      'route.tsx',
+      'routes.js',
+      'routes.jsx',
+      'routes.ts',
+      'routes.tsx',
+    ],
+    fileExtensions: [
+      'routing.ts',
+      'routing.tsx',
+      'routing.js',
+      'routing.jsx',
+      'route.ts',
+      'route.tsx',
+      'route.js',
+      'route.jsx',
+      'routes.ts',
+      'routes.tsx',
+      'routes.js',
+      'routes.jsx',
+    ],
+  },
+
   'rproj': {
     fileExtensions: ['rproj'],
   },
+
   'rsml': {
     fileExtensions: ['rsml'],
   },
+
   'rspec': {
     fileNames: ['.rspec'],
   },
+
+  'rstack': {
+    fileNames: [
+      'rslint.json',
+      'rslint.jsonc',
+    ],
+  },
+
   'rubocop': {
     fileNames: ['.rubocop.yml', '.rubocop-todo.yml', '.rubocop_todo.yml'],
   },
+
   'ruby-gem-lock': {
     fileNames: ['gemfile.lock'],
   },
+
   'ruby-gem': {
     fileNames: ['gemfile'],
   },
+
   'ruby': {
     languageIds: ['ruby'],
     fileExtensions: [
@@ -2662,9 +4158,11 @@ const fileIcons: FileIcons = {
     ],
     fileNames: ['.ruby-version'],
   },
+
   'ruff': {
     fileNames: ['ruff.toml', '.ruff.toml'],
   },
+
   'rust-config': {
     fileNames: [
       'rustfmt.toml',
@@ -2673,6 +4171,7 @@ const fileIcons: FileIcons = {
       'clippy.toml',
     ],
   },
+
   'rust': {
     languageIds: ['rust'],
     fileExtensions: [
@@ -2680,9 +4179,30 @@ const fileIcons: FileIcons = {
       'ron',
     ],
   },
+
   'salesforce': {
     fileExtensions: ['cls'],
   },
+
+  'salt': {
+    fileExtensions: ['sls'],
+  },
+
+  'san': {
+    fileExtensions: ['san'],
+  },
+
+  'sas': {
+    fileExtensions: [
+      'sas',
+      'sas7bdat',
+      'sashdat',
+      'astore',
+      'ast',
+      'sast',
+    ],
+  },
+
   'sass': {
     languageIds: [
       'sass',
@@ -2693,6 +4213,11 @@ const fileIcons: FileIcons = {
       'sass',
     ],
   },
+
+  'sbt': {
+    fileExtensions: ['sbt'],
+  },
+
   'scala': {
     languageIds: ['scala'],
     fileExtensions: [
@@ -2700,13 +4225,31 @@ const fileIcons: FileIcons = {
       'sc',
     ],
   },
+
   'scheme': {
     fileExtensions: ['scm'],
   },
+
+  'scons': {
+    fileNames: [
+      'sconstruct',
+      'sconscript',
+      'scsub',
+    ],
+  },
+
+  'screwdriver': {
+    fileNames: [
+      'screwdriver.yaml',
+      'screwdriver.yml',
+    ],
+  },
+
   'search': {
     languageIds: ['search-result'],
     fileExtensions: ['code-search'],
   },
+
   'security': {
     fileNames: [
       'security.md',
@@ -2714,6 +4257,7 @@ const fileIcons: FileIcons = {
       'security',
     ],
   },
+
   'semantic-release': {
     fileNames: [
       '.releaserc',
@@ -2726,18 +4270,23 @@ const fileIcons: FileIcons = {
       'release.config.cjs',
     ],
   },
+
   'semgrep-ignore': {
     fileNames: ['.semgrepignore'],
   },
+
   'semgrep': {
     fileNames: ['semgrep.yml'],
   },
+
   'sentry': {
     fileNames: ['.sentryclirc'],
   },
+
   'sequelize': {
     fileNames: ['.sequelizerc'],
   },
+
   'serverless': {
     fileNames: [
       'serverless.yml',
@@ -2747,6 +4296,30 @@ const fileIcons: FileIcons = {
       'serverless.ts',
     ],
   },
+
+  'settings': {
+    fileNames: [
+      '.jshintignore',
+      '.buildignore',
+      '.mrconfig',
+      '.yardopts',
+      'manifest.mf',
+      '.clang-format',
+      '.clang-format-ignore',
+      '.clang-tidy',
+      '.conf',
+      'compile_flags.txt',
+    ],
+    fileExtensions: [
+      'cnf',
+      'tool-versions',
+      'directory',
+      'mak',
+      'npmrc',
+      'repo',
+    ],
+  },
+
   'shader': {
     languageIds: [
       'hlsl',
@@ -2792,24 +4365,86 @@ const fileIcons: FileIcons = {
       'wgsl',
     ],
   },
+
+  'simulink': {
+    fileExtensions: ['slx'],
+  },
+
+  'siyuan': {
+    fileExtensions: ['sy'],
+  },
+
   'sketch': {
     fileExtensions: ['sketch'],
   },
+
+  'skill': {
+    fileNames: ['skill.md'],
+    fileExtensions: [
+      'skill.md',
+      'skills.md',
+    ],
+  },
+
   'slide': {
     fileExtensions: ['odp'],
   },
+
   'slidesk': {
     languageIds: ['sdf'],
     fileExtensions: ['sdf', 'sdt'],
   },
+
   'slim': {
     languageIds: ['slim'],
     fileExtensions: ['slim'],
   },
+
+  'slint': {
+    fileExtensions: [
+      'slint',
+      '60',
+    ],
+  },
+
+  'slug': {
+    fileNames: ['.slugignore'],
+  },
+
   'smarty': {
     languageIds: ['smarty'],
     fileExtensions: ['tpl'],
   },
+
+  'sml': {
+    fileExtensions: [
+      'sml',
+      'mlton',
+      'mlb',
+      'sig',
+      'fun',
+      'cm',
+      'lex',
+      'use',
+      'grm',
+    ],
+  },
+
+  'snakemake': {
+    fileNames: ['Snakefile'],
+    fileExtensions: [
+      'smk',
+      'snakemake',
+    ],
+  },
+
+  'snapcraft': {
+    fileNames: [
+      'snapcraft.yaml',
+      'snapcraft.yml',
+    ],
+  },
+
   'snowpack': {
     fileNames: [
       'snowpack.config.js',
@@ -2822,10 +4457,16 @@ const fileIcons: FileIcons = {
       'snowpack.config.json',
     ],
   },
+
+  'snyk': {
+    fileNames: ['.snyk'],
+  },
+
   'solidity': {
     languageIds: ['solidity'],
     fileExtensions: ['sol'],
   },
+
   'sonar-cloud': {
     fileNames: [
       'sonar-project.properties',
@@ -2833,47 +4474,74 @@ const fileIcons: FileIcons = {
       'sonarcloud.yaml',
     ],
   },
+
+  'sonarcloud': {
+    fileNames: ['SonarQube.Analysis.xml'],
+  },
+
   'spwn': {
     fileExtensions: ['spwn'],
   },
+
   'squirrel': {
     languageIds: ['squirrel'],
     fileExtensions: ['nut'],
   },
+
   'stackblitz': {
     fileNames: ['.stackblitzrc'],
   },
+
   'stan': {
     languageIds: ['stan'],
     fileExtensions: ['stan'],
   },
+
   'stata': {
     fileExtensions: ['ado', 'do', 'dta'],
   },
+
+  'steadybit': {
+    fileNames: [
+      '.steadybit.yml',
+      'steadybit.yml',
+      '.steadybit.yaml',
+      'steadybit.yaml',
+    ],
+    fileExtensions: [
+      'steadybit.yml',
+      'steadybit.yaml',
+    ],
+  },
+
   'stencil': {
     fileNames: [
       'stencil.config.js',
       'stencil.config.ts',
     ],
   },
+
   'stitches': {
     fileNames: [
       'stitches.config.js',
       'stitches.config.ts',
     ],
   },
+
   'storybook-svelte': {
     fileExtensions: [
       'story.svelte',
       'stories.svelte',
     ],
   },
+
   'storybook-vue': {
     fileExtensions: [
       'story.vue',
       'stories.vue',
     ],
   },
+
   'storybook': {
     fileExtensions: [
       'stories.js',
@@ -2888,12 +4556,39 @@ const fileIcons: FileIcons = {
       'story.mdx',
     ],
   },
+
+  'stryker': {
+    fileNames: [
+      'stryker.conf.json',
+      'stryker.conf.js',
+      'stryker.conf.cjs',
+      'stryker.conf.mjs',
+      '.stryker.conf.json',
+      '.stryker.conf.js',
+      '.stryker.conf.cjs',
+      '.stryker.conf.mjs',
+      'stryker.config.json',
+      'stryker.config.js',
+      'stryker.config.mjs',
+      'stryker.config.cjs',
+      '.stryker.config.json',
+      '.stryker.config.js',
+      '.stryker.config.mjs',
+      '.stryker.config.cjs',
+    ],
+  },
+
+  'stylable': {
+    fileExtensions: ['st.css'],
+  },
+
   'stylelint-ignore': {
     fileNames: [
       '.stylelintignore',
       '.stylelintcache',
     ],
   },
+
   'stylelint': {
     fileNames: [
       '.stylelintrc',
@@ -2914,21 +4609,55 @@ const fileIcons: FileIcons = {
       '.stylelintrc.mts',
     ],
   },
+
   'stylua-ignore': {
     fileNames: ['.styluaignore'],
   },
+
   'stylua': {
     fileNames: ['stylua.toml'],
   },
+
+  'stylus': {
+    fileExtensions: ['styl'],
+  },
+
   'sublime': {
     fileExtensions: [
       'sublime-project',
       'sublime-workspace',
     ],
   },
+
+  'subtitles': {
+    fileExtensions: [
+      'srt',
+      'ssa',
+      'ttml',
+      'sbv',
+      'dfxp',
+      'vtt',
+      'sub',
+      'ass',
+    ],
+  },
+
   'super-collider': {
     fileExtensions: ['scd'],
   },
+
+  'svelte_js': {
+    fileExtensions: [
+      'svelte.js',
+    ],
+  },
+
+  'svelte_ts': {
+    fileExtensions: [
+      'svelte.ts',
+    ],
+  },
+
   'svelte-config': {
     fileNames: [
       'svelte.config.js',
@@ -2937,29 +4666,52 @@ const fileIcons: FileIcons = {
       'svelte.config.mjs',
     ],
   },
+
   'svelte': {
     languageIds: ['svelte'],
     fileExtensions: ['svelte'],
   },
+
   'svg': {
     languageIds: ['svg'],
     fileExtensions: ['svg'],
   },
+
+  'svgo': {
+    fileNames: [
+      'svgo.config.js',
+      'svgo.config.cjs',
+      'svgo.config.mjs',
+    ],
+  },
+
   'swagger': {
     fileExtensions: ['swagger.json', 'swagger.yml', 'swagger.yaml'],
     fileNames: ['swagger.json', 'swagger.yml', 'swagger.yaml'],
   },
+
+  'sway': {
+    fileExtensions: ['sw'],
+  },
+
+  'swc': {
+    fileExtensions: ['swcrc'],
+  },
+
   'swift': {
     languageIds: ['swift'],
     fileExtensions: ['swift'],
   },
+
   'swiftformat': {
     fileNames: ['.swiftformat'],
   },
+
   'symlink': {
     fileNames: ['symlink'],
     fileExtensions: ['lnk'],
   },
+
   'syncpack': {
     fileNames: [
       '.syncpackrc',
@@ -2972,6 +4724,7 @@ const fileIcons: FileIcons = {
       'syncpack.config.cjs',
     ],
   },
+
   'tailwind': {
     fileNames: [
       'tailwind.js',
@@ -2984,6 +4737,7 @@ const fileIcons: FileIcons = {
       'tailwind.config.mts',
     ],
   },
+
   'taskfile': {
     fileNames: [
       'taskfile.yml',
@@ -2994,9 +4748,11 @@ const fileIcons: FileIcons = {
       '.taskrc.yaml',
     ],
   },
+
   'tauri-ignore': {
     fileNames: ['.taurignore'],
   },
+
   'tauri': {
     fileNames: [
       'tauri.conf.json',
@@ -3009,6 +4765,26 @@ const fileIcons: FileIcons = {
     ],
     fileExtensions: ['tauri'],
   },
+
+  'taze': {
+    fileNames: [
+      '.tazerc',
+      '.tazerc.json',
+    ],
+  },
+
+  'tcl': {
+    fileExtensions: ['tcl'],
+  },
+
+  'teal': {
+    fileExtensions: ['tl'],
+  },
+
+  'template': {
+    fileExtensions: ['template'],
+  },
+
   'terraform': {
     languageIds: ['terraform'],
     fileExtensions: [
@@ -3019,10 +4795,44 @@ const fileIcons: FileIcons = {
       'tfbackend',
     ],
   },
+
+  'test-js': {
+    fileExtensions: [
+      'cjs.snap',
+      'mjs.snap',
+    ],
+  },
+
+  'test-jsx': {
+    fileExtensions: [
+      'spec-d.tsx',
+      'test-d.tsx',
+    ],
+  },
+
+  'test-ts': {
+    fileExtensions: [
+      'cts.snap',
+      'mts.snap',
+    ],
+  },
+
+  'tex': {
+    fileExtensions: [
+      'clo',
+      'latex',
+      'aux',
+      'tikz',
+      'synctex',
+      'synctex.gz',
+    ],
+  },
+
   'text': {
     languageIds: ['plaintext'],
     fileExtensions: ['txt'],
   },
+
   'textlint': {
     fileNames: [
       '.textlintrc',
@@ -3032,9 +4842,27 @@ const fileIcons: FileIcons = {
       '.textlintrc.yaml',
     ],
   },
+
+  'tilt': {
+    fileNames: ['tiltfile'],
+  },
+
   'tldraw': {
     fileExtensions: ['tldr'],
   },
+
+  'tobi': {
+    fileExtensions: ['tobi'],
+  },
+
+  'tobimake': {
+    fileNames: ['.tobimake'],
+  },
+
+  'toc': {
+    fileExtensions: ['toc'],
+  },
+
   'todo': {
     fileExtensions: ['todo'],
     fileNames: [
@@ -3042,25 +4870,80 @@ const fileIcons: FileIcons = {
       'todos.md',
     ],
   },
+
   'toml': {
     languageIds: ['toml'],
     fileExtensions: ['toml'],
   },
+
+  'toon': {
+    fileExtensions: ['toon'],
+  },
+
   'travis': {
     fileNames: ['.travis.yml'],
   },
+
   'tree': {
     fileExtensions: ['tree'],
   },
+
+  'tsconfig': {
+    fileNames: [
+      'tsconfig.renderer.json',
+      'tsconfig.server.json',
+      'tsconfig.client.json',
+      'tsconfig.declaration.json',
+      'tsconfig.dev.json',
+      'tsconfig.prod.json',
+    ],
+  },
+
+  'tsdoc': {
+    fileNames: ['tsdoc.json'],
+  },
+
+  'tsdown': {
+    fileNames: [
+      'tsdown.config.ts',
+      'tsdown.config.mts',
+      'tsdown.config.cts',
+      'tsdown.config.js',
+      'tsdown.config.mjs',
+      'tsdown.config.cjs',
+      'tsdown.config.json',
+      'tsdown.config',
+    ],
+  },
+
+  'tune': {
+    fileNames: [
+      '.env.preprod',
+      '.env.prod.example',
+      '.env.production.example',
+      '.env.stg',
+      '.env.stg.local',
+      '.env.test.example',
+      '.vars',
+      '.dev.vars',
+    ],
+  },
+
   'turbo': {
     fileNames: [
       'turbo.json',
     ],
   },
+
+  'turborepo': {
+    fileNames: ['turbo.jsonc'],
+  },
+
   'twig': {
     languageIds: ['twig'],
     fileExtensions: ['twig'],
   },
+
   'twine': {
     languageIds: [
       'twee3',
@@ -3073,6 +4956,14 @@ const fileIcons: FileIcons = {
       'twee',
     ],
   },
+
+  'typedoc': {
+    fileNames: [
+      'typedoc.js',
+      'typedoc.json',
+    ],
+  },
+
   'typescript-config': {
     fileNames: [
       'tsconfig.json',
@@ -3103,6 +4994,7 @@ const fileIcons: FileIcons = {
     ],
     fileExtensions: ['tsconfig.json'],
   },
+
   'typescript-def': {
     fileExtensions: [
       'd.ts',
@@ -3110,10 +5002,12 @@ const fileIcons: FileIcons = {
       'd.mts',
     ],
   },
+
   'typescript-react': {
     languageIds: ['typescriptreact'],
     fileExtensions: ['tsx'],
   },
+
   'typescript-test': {
     fileExtensions: [
       'spec.ts',
@@ -3137,6 +5031,7 @@ const fileIcons: FileIcons = {
       'cy.tsx',
     ],
   },
+
   'typescript': {
     languageIds: ['typescript'],
     fileExtensions: [
@@ -3145,21 +5040,33 @@ const fileIcons: FileIcons = {
       'mts',
     ],
   },
+
   'typst': {
     languageIds: ['typst'],
     fileExtensions: ['typ'],
     fileNames: ['typst.toml'],
   },
+
+  'uiua': {
+    fileExtensions: ['ua'],
+  },
+
   'uml': {
     fileExtensions: [
       'iuml',
       'wsd',
     ],
   },
+
   'unity': {
     languageIds: ['shaderlab'],
     fileExtensions: ['unity'],
   },
+
+  'unlicense': {
+    fileNames: ['unlicense.txt'],
+  },
+
   'unocss': {
     fileNames: [
       'uno.config.js',
@@ -3172,12 +5079,15 @@ const fileIcons: FileIcons = {
       'unocss.config.mts',
     ],
   },
+
   'url': {
     fileExtensions: ['url'],
   },
+
   'uv': {
     fileNames: ['uv.lock'],
   },
+
   'v': {
     languageIds: ['v'],
     fileExtensions: ['v'],
@@ -3186,19 +5096,36 @@ const fileIcons: FileIcons = {
       'v.mod',
     ],
   },
+
   'vagrant': {
     fileExtensions: ['vagrantfile'],
   },
+
   'vala': {
     languageIds: ['vala'],
     fileExtensions: ['vala'],
   },
+
   'vanilla-extract': {
     fileExtensions: ['css.ts'],
   },
+
   'vapi': {
     fileExtensions: ['vapi'],
   },
+
+  'varnish': {
+    fileExtensions: ['vcl'],
+  },
+
+  'vedic': {
+    fileExtensions: [
+      'ved',
+      'veda',
+      'vedic',
+    ],
+  },
+
   'velocity': {
     fileExtensions: [
       'vm',
@@ -3206,21 +5133,33 @@ const fileIcons: FileIcons = {
       'vtl',
     ],
   },
+
   'vento': {
     fileExtensions: ['vto'],
   },
+
   'vercel-ignore': {
     fileNames: [
       '.vercelignore',
       '.nowignore',
     ],
   },
+
   'vercel': {
     fileNames: [
       'vercel.json',
       'now.json',
     ],
   },
+
+  'verdaccio': {
+    fileNames: ['verdaccio.yml'],
+  },
+
+  'verified': {
+    fileExtensions: ['sigstore.json'],
+  },
+
   'verilog': {
     fileExtensions: [
       'vhd',
@@ -3228,9 +5167,20 @@ const fileIcons: FileIcons = {
       'svh',
     ],
   },
+
+  'verse': {
+    fileExtensions: ['verse'],
+  },
+
+  'vfl': {
+    fileNames: ['.vfl'],
+    fileExtensions: ['vfl'],
+  },
+
   'vhs': {
     fileExtensions: ['tape'],
   },
+
   'video': {
     fileExtensions: [
       'webm',
@@ -3257,6 +5207,7 @@ const fileIcons: FileIcons = {
       'm2v',
     ],
   },
+
   'vim': {
     languageIds: ['viml'],
     fileExtensions: [
@@ -3267,6 +5218,15 @@ const fileIcons: FileIcons = {
       'viminfo',
     ],
   },
+
+  'virtual': {
+    fileExtensions: [
+      'vdi',
+      'vbox',
+      'vbox-prev',
+    ],
+  },
+
   'visual-studio': {
     languageIds: [
       'testOutput',
@@ -3292,6 +5252,16 @@ const fileIcons: FileIcons = {
       'vcxproj.filters',
     ],
   },
+
+  'visualstudio': {
+    fileNames: ['.vsconfig'],
+    fileExtensions: [
+      'wixproj',
+      'bas',
+      'vba',
+    ],
+  },
+
   'vital': {
     fileExtensions: [
       'vital',
@@ -3302,6 +5272,7 @@ const fileIcons: FileIcons = {
       'vitaltheme',
     ],
   },
+
   'vite': {
     fileNames: [
       'vite.config.js',
@@ -3312,6 +5283,7 @@ const fileIcons: FileIcons = {
       'vite.config.mts',
     ],
   },
+
   'vitest': {
     fileNames: [
       'vitest.config.ts',
@@ -3325,14 +5297,17 @@ const fileIcons: FileIcons = {
       'vitest.workspace.json',
     ],
   },
+
   'vs-codium': {
     fileNames: [
       '.vscodium.json',
     ],
   },
+
   'vscode-ignore': {
     fileNames: ['.vscodeignore'],
   },
+
   'vscode': {
     fileExtensions: [
       'vsixmanifest',
@@ -3343,6 +5318,7 @@ const fileIcons: FileIcons = {
       'code-snippets',
     ],
   },
+
   'vue-config': {
     fileNames: [
       'vue.config.js',
@@ -3354,30 +5330,49 @@ const fileIcons: FileIcons = {
       '.vuerc',
     ],
   },
+
   'vue': {
     languageIds: ['vue'],
     fileExtensions: ['vue'],
   },
+
+  'wakatime': {
+    fileNames: ['.wakatime-project'],
+    fileExtensions: ['wakatime-project'],
+  },
+
   'wallaby': {
     fileNames: [
       'wallaby.js',
       'wallaby.conf.js',
     ],
   },
+
   'wally': {
     fileNames: ['wally.toml', 'wally.lock'],
   },
+
+  'warp': {
+    fileNames: ['warp.md'],
+  },
+
   'watchman': {
     fileNames: [
       '.watchmanconfig',
     ],
   },
+
   'web-assembly': {
     fileExtensions: [
       'wat',
       'wasm',
     ],
   },
+
+  'webhint': {
+    fileNames: ['.hintrc'],
+  },
+
   'webpack': {
     fileNames: [
       'webpack.js',
@@ -3559,6 +5554,23 @@ const fileIcons: FileIcons = {
       'webpackfile.mts',
     ],
   },
+
+  'wepy': {
+    fileExtensions: ['wpy'],
+  },
+
+  'werf': {
+    fileNames: [
+      'werf.yaml',
+      'werf.yml',
+      'werf-giterminism.yaml',
+      'werf-giterminism.yml',
+      'werf-includes.lock',
+      'werf-includes.yaml',
+      'werf-includes.yml',
+    ],
+  },
+
   'windi': {
     fileNames: [
       'windi.config.js',
@@ -3569,14 +5581,25 @@ const fileIcons: FileIcons = {
     ],
     fileExtensions: ['windi'],
   },
+
+  'windsurf': {
+    fileNames: ['.windsurfrules'],
+  },
+
   'wolfram': {
     fileExtensions: [
       'wl',
     ],
   },
+
+  'wolframlanguage': {
+    fileExtensions: ['wls'],
+  },
+
   'workflow': {
     languageIds: ['github-actions-workflow'],
   },
+
   'wrangler': {
     fileNames: [
       'wrangler.toml',
@@ -3584,24 +5607,28 @@ const fileIcons: FileIcons = {
       'wrangler.jsonc',
     ],
   },
+
   'wxt': {
     fileNames: [
       'wxt.config.js',
       'wxt.config.ts',
     ],
   },
+
   'xaml': {
     fileExtensions: [
       'xaml',
       'axaml',
     ],
   },
+
   'xcode': {
     fileExtensions: [
       'xcsettings',
       'xcworkspacedata',
     ],
   },
+
   'xib': {
     fileExtensions: [
       'xib',
@@ -3609,9 +5636,11 @@ const fileIcons: FileIcons = {
       'storyboard',
     ],
   },
+
   'xmake': {
     fileNames: ['xmake.lua'],
   },
+
   'xml': {
     fileExtensions: [
       'xml',
@@ -3632,6 +5661,7 @@ const fileIcons: FileIcons = {
       'jrxml',
     ],
   },
+
   'yaml': {
     languageIds: [
       'yaml',
@@ -3642,9 +5672,15 @@ const fileIcons: FileIcons = {
       'yaml',
     ],
   },
+
+  'yang': {
+    fileExtensions: ['yang'],
+  },
+
   'yarn-lock': {
     fileNames: ['yarn.lock'],
   },
+
   'yarn': {
     fileNames: [
       '.yarnrc',
@@ -3656,12 +5692,19 @@ const fileIcons: FileIcons = {
       'yarn.config.cjs',
     ],
   },
+
   'zap': {
     fileExtensions: ['zap'],
   },
+
+  'zeabur': {
+    fileExtensions: ['zeabur'],
+  },
+
   'zig': {
     fileExtensions: ['zig'],
   },
+
   'zip': {
     fileExtensions: [
       '7z',
@@ -3685,6 +5728,14 @@ const fileIcons: FileIcons = {
       'zst',
     ],
   },
+
+  'zizmor': {
+    fileNames: [
+      'zizmor.yml',
+      'zizmor.yaml',
+    ],
+  },
+
 }
 
 const { languageIds, fileExtensions, fileNames } = Object.entries(fileIcons).reduce(

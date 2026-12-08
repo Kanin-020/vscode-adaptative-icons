@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+	<g transform="translate(1 1) scale(0.4375)">
+		<path fill="var(--vscode-ctp-peach)" d="m16 2-4.97 9.782L16 16l5.094-4.218Z"/><path fill="var(--vscode-ctp-peach)" d="M2 6.848V18.64L16 30l7.228-5.844Z"/><path fill="var(--vscode-ctp-peach)" d="M30 18.645V6.71L17.334 17.235l7.284 5.808Z"/>
+	</g>
+</svg>

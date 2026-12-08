@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+	<g fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+		<circle stroke="var(--vscode-ctp-text)" cx="8" cy="8" r="4.3" />
+		<circle stroke="var(--vscode-ctp-text)" cx="8" cy="8" r="1.7" />
+		<path stroke="var(--vscode-ctp-text)" d="M8 1.4v2.3M8 12.3v2.3M1.4 8h2.3M12.3 8h2.3M3.4 3.4l1.6 1.6M11 11l1.6 1.6M12.6 3.4 11 5M5 11l-1.6 1.6" />
+	</g>
+</svg>

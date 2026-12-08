@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+	<g transform="translate(1 1) scale(0.4375)">
+		<path stroke="var(--vscode-ctp-sapphire)" stroke-miterlimit="3.339" stroke-width="4" d="M22 12a4 4 0 1 1 4 4H2m14 10a4 4 0 1 0 4-4H10M8 6a4 4 0 1 1 4 4H2"/><path fill="var(--vscode-ctp-sapphire)" d="M2 20h4v4H2z"/>
+	</g>
+</svg>

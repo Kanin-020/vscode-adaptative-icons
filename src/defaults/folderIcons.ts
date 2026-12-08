@@ -287,6 +287,9 @@ const folderIcons: FolderIcons = {
   'decorators': {
     folderNames: ['decorator', 'decorators'],
   },
+  'deepseek': {
+    folderNames: ['.deepseek'],
+  },
   'devcontainer': {
     folderNames: ['.devcontainer'],
   },
@@ -967,6 +970,9 @@ const folderIcons: FolderIcons = {
   'windows': {
     folderNames: ['windows'],
   },
+  'windsurf': {
+    folderNames: ['.windsurf'],
+  },
   'wordpress': {
     folderNames: ['.wordpress-org', 'wp-content'],
   },
@@ -994,6 +1000,9 @@ const folderIcons: FolderIcons = {
   },
   'yarn': {
     folderNames: ['.yarn'],
+  },
+  'zed': {
+    folderNames: ['.zed'],
   },
 }
 

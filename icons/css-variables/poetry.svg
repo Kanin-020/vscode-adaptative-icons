@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+	<g transform="translate(1 1) scale(0.4375)">
+		<path fill="none" d="M20.137 17.834A18.52 18.52 0 0 1 6 24l5 6a25.1 25.1 0 0 0 13-8Z" stroke="var(--vscode-ctp-sapphire)" stroke-width="2.286" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" d="M6 2v22a18.52 18.52 0 0 0 14.137-6.166Z" stroke="var(--vscode-ctp-sapphire)" stroke-width="2.286" stroke-linecap="round" stroke-linejoin="round"/><path fill="none" d="m6 2 14.137 15.834A23.7 23.7 0 0 0 26 2Z" stroke="var(--vscode-ctp-sapphire)" stroke-width="2.286" stroke-linecap="round" stroke-linejoin="round"/>
+	</g>
+</svg>

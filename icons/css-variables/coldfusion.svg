@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+	<g fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+		<rect stroke="var(--vscode-ctp-sapphire)" x="1.5" y="1.5" width="13" height="13" rx="2" />
+		<path stroke="var(--vscode-ctp-text)" d="M7.2 6.1H6.3a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h.9" />
+		<path stroke="var(--vscode-ctp-text)" d="M9.2 6.1h3.2M9.2 6.1v6.1M9.2 9.2h2.4" />
+	</g>
+</svg>

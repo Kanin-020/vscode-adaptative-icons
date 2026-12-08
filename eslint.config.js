@@ -2,7 +2,7 @@ import config from '@antfu/eslint-config'
 
 export default config(
   {
-    ignores: ['scripts/fixtures/**'],
+    ignores: ['demo/**', 'scripts/fixtures/**'],
   },
   {
     files: ['test/**/*.ts'],

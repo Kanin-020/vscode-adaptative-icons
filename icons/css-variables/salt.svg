@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+	<g transform="translate(1 1) scale(0.875)">
+		<path fill="none" d="M1 8v6h7l3-6h4V2H8L5 8z" stroke="var(--vscode-ctp-sapphire)" stroke-width="1.143" stroke-linecap="round" stroke-linejoin="round"/>
+	</g>
+</svg>

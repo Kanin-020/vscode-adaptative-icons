@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/icons-843-_?colorA=363a4f&colorB=EED49F&style=for-the-badge">
+  <img src="https://img.shields.io/badge/icons-1141-_?colorA=363a4f&colorB=EED49F&style=for-the-badge">
   <img src="https://img.shields.io/badge/palette-adaptive-_?colorA=363a4f&colorB=a6da95&style=for-the-badge">
   <img src="https://img.shields.io/badge/themes-13-_?colorA=363a4f&colorB=b7bdf8&style=for-the-badge">
 </p>
