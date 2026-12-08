@@ -133,7 +133,7 @@ const fileIcons: FileIcons = {
     fileExtensions: ['ino'],
   },
   'asciidoc': {
-    fileExtensions: ['adoc', 'asciidoc', 'asc'],
+    fileExtensions: ['adoc', 'asciidoc'],
   },
   'assembly': {
     fileExtensions: [
@@ -367,9 +367,6 @@ const fileIcons: FileIcons = {
   'bun': {
     fileNames: ['bunfig.toml'],
   },
-  'c-header': {
-    fileExtensions: ['h'],
-  },
   'c': {
     languageIds: ['c'],
     fileExtensions: [
@@ -525,17 +522,6 @@ const fileIcons: FileIcons = {
       'contributing.rst',
       'contributing.txt',
       'contributing',
-    ],
-  },
-  'cpp-header': {
-    fileExtensions: [
-      'hh',
-      'hpp',
-      'hxx',
-      'h++',
-      'hp',
-      'tcc',
-      'inl',
     ],
   },
   'cpp': {
@@ -716,7 +702,6 @@ const fileIcons: FileIcons = {
     fileExtensions: [
       'iso',
       'vcd',
-      'cue',
       'dmg',
       'hdd',
       'vmdk',
@@ -897,14 +882,25 @@ const fileIcons: FileIcons = {
   },
   'electron': {
     fileNames: [
+      'dev-app-update.yml',
+      'electron-builder.config.js',
+      'electron-builder.config.ts',
       'electron-builder.json',
-      'electron-forge.json',
+      'electron-builder.json5',
+      'electron-builder.toml',
+      'electron-builder.yaml',
       'electron-builder.yml',
+      'electron-forge.json',
+      'electron-forge.yaml',
       'electron-forge.yml',
-      'main.js',
-      'preload.js',
-      'main.ts',
-      'preload.ts',
+      'electron.vite.config.cjs',
+      'electron.vite.config.js',
+      'electron.vite.config.mjs',
+      'electron.vite.config.ts',
+      'forge.config.cjs',
+      'forge.config.js',
+      'forge.config.mjs',
+      'forge.config.ts',
     ],
   },
   'eleventy': {
@@ -1414,10 +1410,8 @@ const fileIcons: FileIcons = {
       'jpeg',
       'jpg',
       'gif',
-      'ico',
       'tif',
       'tiff',
-      'psb',
       'ami',
       'apx',
       'avif',
@@ -1460,7 +1454,6 @@ const fileIcons: FileIcons = {
       'pbm',
       'pgm',
       'pnm',
-      'icns',
     ],
   },
   'ionic': {
@@ -1587,7 +1580,6 @@ const fileIcons: FileIcons = {
     fileExtensions: ['schema.json'],
   },
   'json': {
-    languageIds: ['hjson'],
     fileExtensions: [
       'json',
       'jsonc',
@@ -1595,7 +1587,6 @@ const fileIcons: FileIcons = {
       'json5',
       'jsonl',
       'ndjson',
-      'hjson',
       'webmanifest',
     ],
     fileNames: [
@@ -1605,7 +1596,6 @@ const fileIcons: FileIcons = {
       '.jsbeautifyrc',
       '.esformatter',
       'cdp.pid',
-      '.lintstagedrc',
       '.whitesource',
     ],
   },
@@ -1663,7 +1653,6 @@ const fileIcons: FileIcons = {
     fileNames: [
       'knip.json',
       'knip.jsonc',
-      '.knip.jsonc',
       '.knip.jsonc',
       'knip.ts',
       'knip.js',
@@ -1839,7 +1828,6 @@ const fileIcons: FileIcons = {
   'lua': {
     languageIds: ['lua'],
     fileExtensions: ['lua'],
-    fileNames: ['.luacheckrc'],
   },
   'luau-check': {
     fileNames: ['selene.toml', 'selene.yml', 'selene.yaml'],
@@ -1961,9 +1949,6 @@ const fileIcons: FileIcons = {
   'mojo': {
     fileExtensions: ['mojo', '🔥'],
   },
-  'moon': {
-    fileNames: ['moon.yml'],
-  },
   'moonrepo': {
     fileNames: ['moon.yml', 'moon.yaml'],
   },
@@ -1997,7 +1982,6 @@ const fileIcons: FileIcons = {
       'pps',
       'ppam',
       'ppa',
-      'odp',
     ],
   },
   'ms-word': {
@@ -2005,7 +1989,6 @@ const fileIcons: FileIcons = {
       'doc',
       'docm',
       'docx',
-      'dot',
       'dotm',
       'dotx',
       'rtf',
@@ -2161,13 +2144,6 @@ const fileIcons: FileIcons = {
       'panda.config.mjs',
       'panda.config.mts',
       'panda.config.cjs',
-    ],
-  },
-  'panda': {
-    fileNames: [
-      'panda.config.ts',
-      'panda.config.mjs',
-      'panda.config.js',
     ],
   },
   'parse': {
@@ -2493,13 +2469,10 @@ const fileIcons: FileIcons = {
   'python-misc': {
     fileExtensions: ['whl'],
     fileNames: [
-      'requirements.txt',
       'pipfile',
-      '.python-version',
       'manifest.in',
       'pylintrc',
       '.pylintrc',
-      'pyproject.toml',
     ],
   },
   'python': {
@@ -2798,19 +2771,7 @@ const fileIcons: FileIcons = {
     fileExtensions: ['sketch'],
   },
   'slide': {
-    fileExtensions: [
-      'pptx',
-      'ppt',
-      'pptm',
-      'potx',
-      'potm',
-      'ppsx',
-      'ppsm',
-      'pps',
-      'ppam',
-      'ppa',
-      'odp',
-    ],
+    fileExtensions: ['odp'],
   },
   'slidesk': {
     languageIds: ['sdf'],
@@ -2941,7 +2902,7 @@ const fileIcons: FileIcons = {
     ],
   },
   'super-collider': {
-    fileExtensions: ['sc', 'scd'],
+    fileExtensions: ['scd'],
   },
   'svelte-config': {
     fileNames: [
@@ -3167,9 +3128,6 @@ const fileIcons: FileIcons = {
   'uml': {
     fileExtensions: [
       'iuml',
-      'pu',
-      'puml',
-      'plantuml',
       'wsd',
     ],
   },
@@ -3652,7 +3610,6 @@ const fileIcons: FileIcons = {
       'dmn',
       'jrxml',
     ],
-    fileNames: ['.htaccess'],
   },
   'yaml': {
     languageIds: [
@@ -3691,7 +3648,6 @@ const fileIcons: FileIcons = {
       'aseprite-extension',
       'bz',
       'bz2',
-      'db',
       'gz',
       'paq8n',
       'paq8o',

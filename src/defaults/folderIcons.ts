@@ -46,8 +46,6 @@ const folderIcons: FolderIcons = {
       'app',
       'apps',
       'application',
-      'project',
-      'projects',
     ],
   },
   'archive': {
@@ -418,7 +416,6 @@ const folderIcons: FolderIcons = {
   'git': {
     folderNames: [
       '.git',
-      'patches',
       'githooks',
       '.githooks',
       'submodules',
